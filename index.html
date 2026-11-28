@@ -103,13 +103,30 @@ footer a { color: var(--yellow); }
 .modal h3 { font-size: 17px; margin: 14px 0 4px; color: var(--green); }
 .qrimg { display: block; width: 300px; max-width: 85%; margin: 8px auto 4px; border-radius: 10px; border: 1px solid var(--line); }
 .verify { background: #FFFBEA; border: 1px solid #F6C945; border-radius: 8px; padding: 6px 10px; font-size: 14px; color: #3D4A1C; }
+.choose { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.pick { background: var(--card); border: 2px solid var(--line); border-radius: 18px; padding: 26px; text-decoration: none; color: var(--ink); display: block; transition: border-color .15s, transform .1s; }
+.pick:hover { border-color: var(--green); transform: translateY(-2px); }
+.pick h3 { font-size: 24px; margin-bottom: 6px; }
+.pick .for { color: var(--muted); margin: 0 0 12px; }
+.pick .go { display: inline-block; margin-top: 10px; background: var(--yellow); color: var(--ink); font-weight: 700; border-radius: 10px; padding: 10px 18px; }
+.pick.gt .go { background: var(--green); color: #fff; }
+.tbl { width: 100%; border-collapse: collapse; background: var(--card); border-radius: 12px; overflow: hidden; margin: 10px 0 26px; font-size: 15px; }
+.tbl th, .tbl td { padding: 10px 14px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+.tbl th { background: #E8F1E2; color: var(--ink); }
+.tbl tr:last-child td { border-bottom: none; }
+.callout { background: #FFFBEA; border-left: 5px solid var(--yellow); border-radius: 8px; padding: 14px 18px; margin: 10px 0 26px; }
+.sources { font-size: 14px; color: var(--muted); }
+.sources a { word-break: break-word; }
+h3.sub { margin: 30px 0 8px; font-size: 21px; }
+.faq h3 { margin: 26px 0 10px; font-size: 18px; color: var(--green); }
+@media (max-width: 860px) { .choose { grid-template-columns: 1fr; } .tbl { font-size: 14px; } }
 </style>
 </head>
 <body>
 
 <nav><div class="wrap">
   <a class="logo" href="#"><span class="mark">GRE</span> GRE Practice</a>
-  <div class="links"><a href="#apps">Apps</a><a href="#features">Features</a><a href="#how">How it works</a><a href="#faq">FAQ</a>
+  <div class="links"><a href="#apps">Apps</a><a href="#features">Features</a><a href="#rules">Rules</a><a href="#how">How it works</a><a href="#faq">FAQ</a>
     <a class="btn primary small coffee" href="#" onclick="openCoffee();return false;">☕ Buy me a coffee</a></div>
 </div></nav>
 
@@ -169,6 +186,53 @@ footer a { color: var(--yellow); }
   </div>
 </div></section>
 
+
+<section id="rules"><div class="wrap">
+  <div class="kicker">Rules and format</div>
+  <h2>How the GRE works</h2>
+  <p class="lead">The current format and rules in plain English. ETS changes details from time to time, so confirm on ets.org before you book.</p>
+  <h3 class="sub">GRE General Test (since September 2023)</h3>
+  <table class="tbl">
+    <tr><th>Section</th><th>Questions</th><th>Time</th></tr>
+    <tr><td><b>Analytical Writing</b> (always first)</td><td>1 "Analyze an Issue" essay</td><td>30 min</td></tr>
+    <tr><td><b>Verbal Reasoning</b></td><td>Section 1: 12 · Section 2: 15</td><td>18 min · 23 min</td></tr>
+    <tr><td><b>Quantitative Reasoning</b></td><td>Section 1: 12 · Section 2: 15</td><td>21 min · 26 min</td></tr>
+    <tr><td><b>Total</b></td><td colspan="2">About 1 hour 58 minutes. No unscored section, no scheduled break. Verbal and Quant can come in either order.</td></tr>
+  </table>
+  <table class="tbl">
+    <tr><th>Item</th><th>Rule</th></tr>
+    <tr><td>Adaptive</td><td>Section-level adaptive: how well you do in Section 1 of a measure decides whether Section 2 is harder or easier. A harder Section 2 is needed for top scores.</td></tr>
+    <tr><td>Navigation</td><td>Inside a section you can skip, mark, review and change answers. You cannot return to a finished section.</td></tr>
+    <tr><td>Calculator</td><td>An on-screen calculator is provided for Quant. No personal calculators.</td></tr>
+    <tr><td>Scores</td><td>Verbal and Quant: 130 to 170 each (1-point steps). Writing: 0 to 6 (half points). No penalty for wrong answers.</td></tr>
+    <tr><td>Results</td><td>Unofficial Verbal and Quant scores appear at the end of the test. Official scores (with Writing) come in about 8 to 10 days.</td></tr>
+    <tr><td>Validity</td><td><b>5 years</b> from the test date.</td></tr>
+    <tr><td>ScoreSelect</td><td>You choose which test dates to send. Universities see only what you send.</td></tr>
+    <tr><td>Retakes</td><td>Once every 21 days, up to 5 times in any rolling 12-month period.</td></tr>
+    <tr><td>Where</td><td>At a test center (Bangladesh: Dhaka) or at home with an online proctor, where available. Scores are the same and reported the same way.</td></tr>
+    <tr><td>Fee and payment</td><td>About <b>US$249</b> in most countries from August 2026 (check ETS checkout). Paid in US dollars by an international or dual-currency card; bKash and Nagad are not accepted. Rescheduling has an extra fee.</td></tr>
+    <tr><td>ID</td><td>A valid passport, with the name exactly as on your booking.</td></tr>
+  </table>
+  <h3 class="sub">GRE Physics Subject Test</h3>
+  <table class="tbl">
+    <tr><th>Item</th><th>Rule</th></tr>
+    <tr><td>Format</td><td>About 70 five-choice questions in 2 hours, computer-delivered. No calculator.</td></tr>
+    <tr><td>Test windows 2026 to 2027</td><td>14 to 27 September 2026 · 19 October to 1 November 2026 · 19 April to 2 May 2027. Register early; seats fill up.</td></tr>
+    <tr><td>Scores</td><td>ETS now reports Physics as a percent-correct score (0 to 100). Scores are valid for 5 years.</td></tr>
+    <tr><td>Retakes</td><td>Once every 14 days.</td></tr>
+  </table>
+  <h3 class="sub">Do universities still ask for the GRE?</h3>
+  <div class="callout">Since 2020 many US graduate programs have made the GRE <b>optional</b> or stopped accepting it. It is still common for economics, many business, some engineering and some science programs, and a strong score can help international applicants when it is optional. Universities in the UK, Europe and Australia rarely ask for it. <b>Always check each program's admissions page</b>; the requirement can differ between departments of the same university.</div>
+  <table class="tbl">
+    <tr><th>Physics PhD (USA), 2026 to 2027 cycle</th><th>What a recent survey found</th></tr>
+    <tr><td>Physics GRE required</td><td>A third-party check of 53 programs (October 2026) found 7 still requiring it: Brown, Caltech, Cornell (some areas), Harvard, Stanford, UC Berkeley and the University of Chicago. Chicago's own page confirms it.</td></tr>
+    <tr><td>Optional</td><td>For example Yale; Northwestern Physics (but Northwestern Astronomy does not accept GRE scores).</td></tr>
+    <tr><td>Not required</td><td>Many programs, for example Arizona State.</td></tr>
+    <tr><td>English test</td><td>International applicants usually also need TOEFL or IELTS (often IELTS 7.0) unless the university gives a waiver.</td></tr>
+  </table>
+  <p class="sources"><b>Sources:</b> <a href="https://www.ets.org/gre/test-takers/subject-tests/schedule.html">ETS: Subject Test schedule</a> · <a href="https://www.ets.org/gre/score-users/about/subject-tests.html">ETS: about Subject Tests</a> · <a href="https://physicsrecruitment.psd.uchicago.edu/apply/">UChicago Physics: apply</a> · <a href="https://physics.yale.edu/prospective-graduate-student-faq">Yale Physics FAQ</a> · <a href="https://physics.northwestern.edu/graduate/doctoral-program/admissions/">Northwestern Physics admissions</a> · <a href="https://physics.asu.edu/admissions/phd-admissions">ASU Physics PhD</a> · <a href="https://physics.brown.edu/academics/graduate/how-apply/testing-requirements">Brown Physics testing</a> · <a href="https://www.keiko.study/blog/colleges-requiring-gre-physics">Programs requiring GRE Physics (third party)</a> · <a href="https://scholarsheba.com/guides/gre-preparation-in-bangladesh-complete-guide">GRE in Bangladesh guide</a>. Checked November 2026.</p>
+</div></section>
+
 <section id="features"><div class="wrap">
   <div class="kicker">Features</div>
   <h2>Built for focused practice</h2>
@@ -198,13 +262,24 @@ footer a { color: var(--yellow); }
   <div class="kicker">FAQ</div>
   <h2>Questions</h2>
   <div class="faq">
-    <details><summary>Is it really free?</summary><p>Yes. Both apps are free and open source under the MIT license.</p></details>
+    <h3>About the test</h3>
+    <details><summary>Does everyone in Bangladesh get the same GRE questions on the same day?</summary><p>No. The GRE is computer-based and adaptive, and questions come from a large pool, so two people on the same day, even in the same room, usually see different questions. There is no single national paper, so "question leaks" are not a real shortcut, and sharing questions breaks ETS rules.</p></details>
+    <details><summary>Is the at-home GRE accepted like the center test?</summary><p>Yes. ETS reports both the same way, and universities do not see a difference. At home you need a quiet private room, a suitable computer, a webcam and a stable connection; check the ETS equipment rules first.</p></details>
+    <details><summary>What does "section-level adaptive" mean?</summary><p>The test does not change after every question. It looks at your result in the first Verbal (or Quant) section and then gives you an easier or harder second section. Doing well in Section 1 matters.</p></details>
+    <details><summary>Can I go back to earlier questions?</summary><p>Yes, within the same section: you can mark questions and return to them. Once you leave a section, it is closed.</p></details>
+    <h3>Scores</h3>
+    <details><summary>What is a good GRE score?</summary><p>It depends on the program. For competitive STEM programs, a high Quant score (often mid 160s or more) is common among admitted students; humanities programs care more about Verbal and Writing. Check each program's class profile if it publishes one.</p></details>
+    <details><summary>Can I hide a bad attempt?</summary><p>Yes. With ScoreSelect you choose which test dates to send, so a weaker attempt does not have to be seen.</p></details>
+    <details><summary>How long are scores valid?</summary><p>Five years, for both the General Test and the Physics Subject Test.</p></details>
+    <h3>Applying</h3>
+    <details><summary>If a program says "GRE optional", should I send it?</summary><p>Send it if your score is strong for that program; it can support your application, especially if your grades or university are less known abroad. If your score is weak, you can leave it out.</p></details>
+    <details><summary>General GRE or Physics GRE: which do I need?</summary><p>They are different tests. The General Test measures verbal, quantitative and writing skills for any field. The Physics Subject Test checks undergraduate physics and is asked for only by some physics PhD programs. Check each program; some want one, both or neither.</p></details>
+    <details><summary>Do I also need IELTS or TOEFL?</summary><p>Usually yes, for international applicants. The GRE does not replace an English test unless the university says so. See our <a href="https://debapriyoguha.github.io/ielts/">IELTS page</a>.</p></details>
+    <details><summary>How do I pay from Bangladesh?</summary><p>By an international or dual-currency debit or credit card in US dollars on the ETS website. Local mobile payments are not accepted.</p></details>
+    <h3>About these apps</h3>
+    <details><summary>Are these real ETS questions?</summary><p>No. All questions are original practice questions written in the GRE style. For score estimates, use the official ETS POWERPREP tests too.</p></details>
     <details><summary>Do I need internet?</summary><p>Only to download. After that the apps run fully offline in your browser.</p></details>
-    <details><summary>Where are my answers saved?</summary><p>In your own browser on your own device. Nothing is sent anywhere. Use "Save backup" to keep a copy, and use the same browser each time.</p></details>
-    <details><summary>Are these official ETS questions?</summary><p>No. All questions are original practice items written in the GRE style. For scaled-score estimates, use the official ETS practice tests as well.</p></details>
-    <details><summary>Which browser should I use?</summary><p>Chrome or Edge on Windows, macOS or Linux. The audio feature uses your system's built-in English voice.</p></details>
   </div>
-
   <div class="support">
     <div><h2>☕ Enjoying the apps?</h2><p>A small coffee helps keep them free and growing.</p></div>
     <button class="btn green" onclick="openCoffee()">Buy me a coffee</button>
