@@ -87,7 +87,7 @@ footer a { color: var(--yellow); }
 /* modal */
 .modal-bg { position: fixed; inset: 0; background: rgba(8,30,22,.6); display: none; align-items: center; justify-content: center; z-index: 100; padding: 16px; }
 .modal-bg.open { display: flex; }
-.modal { background: #fff; border-radius: 16px; max-width: 440px; width: 100%; padding: 26px; position: relative; box-shadow: 0 16px 40px rgba(0,0,0,.3); }
+.modal { background: #fff; border-radius: 16px; max-width: 440px; max-height: 92vh; overflow-y: auto; width: 100%; padding: 26px; position: relative; box-shadow: 0 16px 40px rgba(0,0,0,.3); }
 .modal-x { position: absolute; top: 10px; right: 12px; border: none; background: none; font-size: 20px; color: #555; cursor: pointer; }
 .modal ol { padding-left: 20px; line-height: 2; }
 .copyrow { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
@@ -100,6 +100,9 @@ footer a { color: var(--yellow); }
   .links a:not(.coffee) { display: none; }
   .support { padding: 28px; }
 }
+.modal h3 { font-size: 17px; margin: 14px 0 4px; color: var(--green); }
+.qrimg { display: block; width: 300px; max-width: 85%; margin: 8px auto 4px; border-radius: 10px; border: 1px solid var(--line); }
+.verify { background: #FFFBEA; border: 1px solid #F6C945; border-radius: 8px; padding: 6px 10px; font-size: 14px; color: #3D4A1C; }
 </style>
 </head>
 <body>
@@ -217,12 +220,14 @@ footer a { color: var(--yellow); }
   <div class="modal" role="dialog" aria-label="Buy me a coffee">
     <button class="modal-x" onclick="closeCoffee()" title="Close">✕</button>
     <h2>☕ Buy me a coffee</h2>
-    <p>If these apps helped your preparation, you can send any amount through <b>Airtm</b>.</p>
+    <p>If these apps helped your preparation, you can send any amount in one of two ways.</p>
+    <h3 class="opt1">From anywhere: Airtm</h3>
     <ol>
       <li>Open Airtm Send: <a class="btn green small" href="https://app.airtm.com/send-or-request/send" target="_blank" rel="noopener">Open Airtm ↗</a></li>
       <li>Send to this email:<div class="copyrow"><code id="coffeeTo">debapriyoguha@gmail.com</code><button class="btn ghost small" onclick="copyCoffee(this)">Copy</button></div></li>
       <li>Choose any amount and confirm.</li>
     </ol>
+    <h3 class="opt2">From Bangladesh: Bangla QR</h3><p class="small">Scan with bKash or any bank app, then choose Send Money.</p><img class="qrimg" src="assets/bangla-qr.png" alt="Bangla QR code for bKash Send Money"><p class="small verify">To check: after scanning, bKash shows the receiver as <b>D*** P**** G***</b> (<b>018******459</b>). Please make sure these match before you send.</p>
     <p style="color:#4B6157;font-size:14px;margin:0">Thank you for your support!</p>
   </div>
 </div>
