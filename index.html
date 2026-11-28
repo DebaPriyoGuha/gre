@@ -120,13 +120,26 @@ footer a { color: var(--yellow); }
 h3.sub { margin: 30px 0 8px; font-size: 21px; }
 .faq h3 { margin: 26px 0 10px; font-size: 18px; color: var(--green); }
 @media (max-width: 860px) { .choose { grid-template-columns: 1fr; } .tbl { font-size: 14px; } }
+.calc2 { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin: 10px 0 26px; }
+.tool { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 18px 20px; }
+.tool h4 { margin: 0 0 10px; font-family: "Space Grotesk"; font-size: 18px; }
+.tool label { font-size: 14px; color: var(--muted); margin-right: 6px; }
+.tool input, .tool select { font: inherit; padding: 6px 8px; border: 1.5px solid var(--line); border-radius: 8px; width: 80px; margin: 4px 8px 4px 0; }
+.tool select { width: auto; }
+.tool .out { margin-top: 10px; font-size: 18px; font-weight: 700; color: var(--green); }
+.tbl.tight td, .tbl.tight th { padding: 6px 10px; }
+.cols3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.timeline { border-left: 4px solid var(--yellow); padding-left: 18px; margin: 10px 0 26px; }
+.timeline div { margin: 0 0 12px; }
+.timeline b { color: var(--green); }
+@media (max-width: 860px) { .calc2, .cols3 { grid-template-columns: 1fr; } }
 </style>
 </head>
 <body>
 
 <nav><div class="wrap">
   <a class="logo" href="#"><span class="mark">GRE</span> GRE Practice</a>
-  <div class="links"><a href="#apps">Apps</a><a href="#features">Features</a><a href="#rules">Rules</a><a href="#how">How it works</a><a href="#faq">FAQ</a>
+  <div class="links"><a href="#apps">Apps</a><a href="#features">Features</a><a href="#rules">Rules</a><a href="#scores">Scores</a><a href="#how">How it works</a><a href="#faq">FAQ</a>
     <a class="btn primary small coffee" href="#" onclick="openCoffee();return false;">☕ Buy me a coffee</a></div>
 </div></nav>
 
@@ -233,6 +246,47 @@ h3.sub { margin: 30px 0 8px; font-size: 21px; }
   <p class="sources"><b>Sources:</b> <a href="https://www.ets.org/gre/test-takers/subject-tests/schedule.html">ETS: Subject Test schedule</a> · <a href="https://www.ets.org/gre/score-users/about/subject-tests.html">ETS: about Subject Tests</a> · <a href="https://physicsrecruitment.psd.uchicago.edu/apply/">UChicago Physics: apply</a> · <a href="https://physics.yale.edu/prospective-graduate-student-faq">Yale Physics FAQ</a> · <a href="https://physics.northwestern.edu/graduate/doctoral-program/admissions/">Northwestern Physics admissions</a> · <a href="https://physics.asu.edu/admissions/phd-admissions">ASU Physics PhD</a> · <a href="https://physics.brown.edu/academics/graduate/how-apply/testing-requirements">Brown Physics testing</a> · <a href="https://www.keiko.study/blog/colleges-requiring-gre-physics">Programs requiring GRE Physics (third party)</a> · <a href="https://scholarsheba.com/guides/gre-preparation-in-bangladesh-complete-guide">GRE in Bangladesh guide</a>. Checked November 2026.</p>
 </div></section>
 
+
+<section id="scores"><div class="wrap">
+  <div class="kicker">Scores and targets</div>
+  <h2>How the GRE is scored</h2>
+  <p class="lead">Your score is not a simple percentage. Here is how it works, and what each score means compared with other test takers.</p>
+  <table class="tbl tight">
+    <tr><th>Measure</th><th>Scale</th><th>How it is made</th></tr>
+    <tr><td><b>Verbal</b> and <b>Quant</b></td><td>130 to 170, 1-point steps</td><td>Your number of correct answers across both sections, adjusted for the difficulty of the sections you received (equating). Because of the adaptive design, the same number of correct answers on a harder Section 2 gives a higher score. No penalty for wrong answers.</td></tr>
+    <tr><td><b>Analytical Writing</b></td><td>0 to 6, half-point steps</td><td>Your essay is scored by a trained reader and by ETS's automated scoring engine. If the two scores differ too much, a second human reader decides.</td></tr>
+  </table>
+  <h3 class="sub">Percentiles: what your score means</h3>
+  <p>A percentile shows the percentage of test takers who scored <b>lower</b> than you. Official ETS data, based on about 790,000 test takers (July 2022 to June 2025). Average scores: Verbal 151.4, Quant 157.6, Writing 3.46.</p>
+  <table class="tbl tight"><tr><th>Score</th><th>Verbal percentile</th><th>Quant percentile</th></tr><tr><td><b>170</b></td><td>99%</td><td>89%</td></tr><tr><td><b>168</b></td><td>98%</td><td>80%</td></tr><tr><td><b>165</b></td><td>95%</td><td>67%</td></tr><tr><td><b>163</b></td><td>90%</td><td>60%</td></tr><tr><td><b>160</b></td><td>82%</td><td>50%</td></tr><tr><td><b>158</b></td><td>76%</td><td>45%</td></tr><tr><td><b>155</b></td><td>64%</td><td>37%</td></tr><tr><td><b>153</b></td><td>54%</td><td>31%</td></tr><tr><td><b>150</b></td><td>39%</td><td>23%</td></tr><tr><td><b>145</b></td><td>21%</td><td>12%</td></tr><tr><td><b>140</b></td><td>10%</td><td>5%</td></tr></table>
+  <div class="callout"><b>Why is Quant 170 only the 89th percentile?</b> Many test takers, especially in engineering and science, score very high in Quant, so a perfect Quant score is common. A Verbal score of 160 (82nd percentile) is relatively rarer than a Quant score of 160 (50th percentile).</div>
+  <h3 class="sub">Analytical Writing levels</h3>
+  <table class="tbl tight"><tr><th>Score</th><th>Percentile</th><th>Meaning</th></tr><tr><td><b>6.0</b></td><td>99%</td><td>Outstanding: insightful, well-supported, superb control of language</td></tr><tr><td><b>5.0 to 5.5</b></td><td>93% to 98%</td><td>Strong: well-developed, clear and generally precise</td></tr><tr><td><b>4.0 to 4.5</b></td><td>63% to 85%</td><td>Adequate: competent analysis with acceptable control of language</td></tr><tr><td><b>3.0 to 3.5</b></td><td>16% to 40%</td><td>Limited: some competence but clear weaknesses</td></tr><tr><td><b>2.0 to 2.5</b></td><td>3% to 7%</td><td>Seriously flawed</td></tr><tr><td><b>0 to 1.5</b></td><td>1% or less</td><td>Fundamentally deficient, off-topic or blank</td></tr></table>
+  <h3 class="sub">Set your target</h3>
+  <div class="calc2">
+    <div class="tool"><h4>Score to percentile</h4>
+      <label>Verbal</label><input id="gV" type="number" min="130" max="170" value="158"><label>Quant</label><input id="gQ" type="number" min="130" max="170" value="165">
+      <div class="out" id="gOut"></div></div>
+    <div class="tool"><h4>A practical target for strong STEM programs</h4>
+      <p style="margin:0">Many applicants admitted to competitive science and engineering graduate programs report <b>Quant 165 or higher</b>, <b>Verbal 155 or higher</b> and <b>Writing 4.0 or higher</b>. Programs differ, and many are now GRE-optional, so check each program's admitted-student profile if it publishes one.</p></div>
+  </div>
+  <div class="callout"><b>Physics GRE:</b> ETS now reports it as a percent-correct score from 0 to 100. Because editions are not equated, compare yourself using the official practice book rather than a fixed cut-off.</div>
+</div></section>
+
+<section id="history"><div class="wrap">
+  <div class="kicker">History and importance</div>
+  <h2>Why the GRE matters</h2>
+  <div class="timeline">
+    <div><b>1936</b> · The test begins as an experiment of the Carnegie Foundation with the graduate deans of Harvard, Yale, Princeton and Columbia.</div>
+    <div><b>1948</b> · The newly created ETS (Educational Testing Service) takes over the GRE.</div>
+    <div><b>2011</b> · The "revised GRE" introduces the 130 to 170 scale (it used to be 200 to 800).</div>
+    <div><b>2023</b> · The shorter GRE: under 2 hours, one essay, no unscored section.</div>
+    <div><b>2026</b> · Taken at test centers or at home, on almost any day of the year.</div>
+  </div>
+  <p>The GRE is the main standardized admissions test for graduate programs in the United States and is used by many business schools as an alternative to the GMAT. About 790,000 people took it over the three years to June 2025, roughly a quarter of a million a year. Even where it is optional, a strong score can help international applicants show that they are ready for graduate-level work.</p>
+  <p class="sources"><b>Sources:</b> <a href="https://www.ets.org/content/dam/ets-india/pdfs/gre/gre-guide-table-1a.pdf">ETS: GRE General Test Interpretive Data (2026)</a> · <a href="https://www.tr.ets.org/pdfs/gre/interpreting-gre-scores.pdf">ETS: Interpreting your GRE scores 2026 to 2027</a> · <a href="https://en.wikipedia.org/wiki/Graduate_Record_Examinations">Wikipedia: GRE</a> · <a href="https://www.manhattanreview.com/gre-history/">GRE history</a>.</p>
+</div></section>
+
 <section id="features"><div class="wrap">
   <div class="kicker">Features</div>
   <h2>Built for focused practice</h2>
@@ -318,6 +372,17 @@ function copyCoffee(b) {
     try { document.execCommand("copy"); done(); } catch (e) { alert("Copy this email: " + to); } t.remove(); };
   try { if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(to).then(done, fallback); else fallback(); } catch (e) { fallback(); }
 }
+</script>
+
+<script>
+(function () {
+  const V = {170:99,169:99,168:98,167:97,166:96,165:95,164:93,163:90,162:88,161:85,160:82,159:79,158:76,157:72,156:68,155:64,154:59,153:54,152:48,151:43,150:39,149:34,148:30,147:27,146:24,145:21,144:18,143:16,142:14,141:11,140:10,139:8,138:6,137:5,136:4,135:3,134:2,133:2,132:1,131:1,130:0}, Q = {170:89,169:85,168:80,167:75,166:72,165:67,164:63,163:60,162:57,161:53,160:50,159:47,158:45,157:42,156:39,155:37,154:34,153:31,152:29,151:26,150:23,149:21,148:19,147:16,146:14,145:12,144:10,143:9,142:7,141:6,140:5,139:4,138:3,137:2,136:2,135:1,134:1,133:1,132:0,131:0,130:0};
+  const $ = id => document.getElementById(id);
+  const ord = n => n + (n % 100 >= 11 && n % 100 <= 13 ? "th" : ["th", "st", "nd", "rd"][n % 10] || "th");
+  function go() { const v = Math.min(170, Math.max(130, parseInt($("gV").value) || 130)), q = Math.min(170, Math.max(130, parseInt($("gQ").value) || 130));
+    $("gOut").textContent = "Verbal " + v + " → " + ord(V[v]) + " percentile · Quant " + q + " → " + ord(Q[q]) + " percentile"; }
+  ["gV", "gQ"].forEach(i => $(i).addEventListener("input", go)); go();
+})();
 </script>
 </body>
 </html>
