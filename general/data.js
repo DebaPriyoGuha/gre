@@ -18,6 +18,29 @@ window.GRE_DATA = {
 ],
 "ans": [
 3
+],
+"topic": "Arithmetic",
+"sub": "Integers",
+"concept": "List every allowed case. If different cases give different relationships, the answer is D.",
+"why": [
+"Not always: for (4, 3), x − y = 1, equal to B.",
+"Never: x − y is at least 1 here.",
+"Only for (4, 3); for (12, 1) A is 11.",
+"Correct: cases give 'greater' and 'equal'."
+],
+"words": [
+[
+"integer",
+"a whole number: ..., −2, −1, 0, 1, 2, ...",
+"পূর্ণসংখ্যা",
+"ইন্টিজার"
+],
+[
+"positive",
+"greater than 0",
+"ধনাত্মক",
+"পজিটিভ"
+]
 ]
 },
 {
@@ -38,6 +61,23 @@ window.GRE_DATA = {
 ],
 "ans": [
 2
+],
+"topic": "Arithmetic",
+"sub": "Exponents",
+"concept": "k copies of aⁿ added = k·aⁿ. Here 3·3²⁰ = 3²¹.",
+"why": [
+"A equals B exactly.",
+"A equals B exactly.",
+"Correct: 3 × 3²⁰ = 3²¹.",
+"Both are fixed numbers, so it can be determined."
+],
+"words": [
+[
+"exponent",
+"the small raised number showing repeated multiplication",
+"ঘাত, সূচক",
+"এক্সপোনেন্ট"
+]
 ]
 },
 {
@@ -58,6 +98,35 @@ window.GRE_DATA = {
 ],
 "ans": [
 3
+],
+"topic": "Arithmetic",
+"sub": "Remainders, odd and even",
+"concept": "Even² = 4k → remainder 0. Odd² = 4k + 1 → remainder 1.",
+"why": [
+"A is never greater than 1 (it is 0 or 1).",
+"Only true when n is even.",
+"Only true when n is odd.",
+"Correct: depends on whether n is even or odd."
+],
+"words": [
+[
+"remainder",
+"what is left over after division",
+"ভাগশেষ",
+"রিমেইন্ডার"
+],
+[
+"even",
+"divisible by 2",
+"জোড়",
+"ইভেন"
+],
+[
+"odd",
+"not divisible by 2",
+"বিজোড়",
+"অড"
+]
 ]
 },
 {
@@ -78,6 +147,41 @@ window.GRE_DATA = {
 ],
 "ans": [
 0
+],
+"topic": "Geometry",
+"sub": "Circles and squares",
+"concept": "Circle: C = 2πr, A = πr². For a fixed perimeter, a circle has the largest area.",
+"why": [
+"Correct: 25/π ≈ 7.96 > 6.25.",
+"The circle is bigger, not smaller.",
+"7.96 ≠ 6.25.",
+"Both areas are fixed numbers."
+],
+"words": [
+[
+"circumference",
+"the distance around a circle",
+"পরিধি",
+"সারকামফারেন্স"
+],
+[
+"area",
+"the space inside a flat shape",
+"ক্ষেত্রফল",
+"এরিয়া"
+],
+[
+"perimeter",
+"the total length around a shape",
+"পরিসীমা",
+"পেরিমিটার"
+],
+[
+"radius",
+"distance from the center of a circle to its edge",
+"ব্যাসার্ধ",
+"রেডিয়াস"
+]
 ]
 },
 {
@@ -98,6 +202,35 @@ window.GRE_DATA = {
 ],
 "ans": [
 0
+],
+"topic": "Arithmetic",
+"sub": "Powers and roots of fractions",
+"concept": "For 0 < x < 1: √x > x > x².",
+"why": [
+"Correct: e.g. x = 0.25 gives 0.5 > 0.0625.",
+"Squaring a fraction makes it smaller, so B is smaller.",
+"They are equal only at 0 or 1, which are excluded.",
+"The order is the same for every x in (0, 1)."
+],
+"words": [
+[
+"square root",
+"a number that gives the original when multiplied by itself",
+"বর্গমূল",
+"স্কয়ার রুট"
+],
+[
+"exponent",
+"the small raised number showing repeated multiplication",
+"ঘাত, সূচক",
+"এক্সপোনেন্ট"
+],
+[
+"fraction",
+"a part of a whole, written a/b",
+"ভগ্নাংশ",
+"ফ্র্যাকশন"
+]
 ]
 },
 {
@@ -118,6 +251,35 @@ window.GRE_DATA = {
 ],
 "ans": [
 0
+],
+"topic": "Arithmetic",
+"sub": "Factors and divisors",
+"concept": "If n = pᵃqᵇ…, the number of divisors is (a + 1)(b + 1)….",
+"why": [
+"Correct: 72 = 2³·3² → 12; 100 = 2²·5² → 9.",
+"100 has fewer divisors.",
+"12 ≠ 9.",
+"Both counts are fixed."
+],
+"words": [
+[
+"divisor",
+"a number that divides another exactly (same as factor)",
+"উৎপাদক, ভাজক",
+"ডিভাইজার"
+],
+[
+"prime",
+"a number greater than 1 with exactly two divisors, 1 and itself",
+"মৌলিক সংখ্যা",
+"প্রাইম"
+],
+[
+"positive",
+"greater than 0",
+"ধনাত্মক",
+"পজিটিভ"
+]
 ]
 },
 {
@@ -138,6 +300,29 @@ window.GRE_DATA = {
 ],
 "ans": [
 0
+],
+"topic": "Data Analysis",
+"sub": "Standard deviation",
+"concept": "Adding a value equal to the mean makes the data more bunched: standard deviation decreases.",
+"why": [
+"Correct: the extra 11 equals the mean.",
+"B is less spread out.",
+"Adding a value changes the SD unless the set is constant.",
+"No calculation needed; the effect is always a decrease."
+],
+"words": [
+[
+"standard deviation",
+"a measure of how spread out the values are",
+"আদর্শ বিচ্যুতি",
+"স্ট্যান্ডার্ড ডিভিয়েশন"
+],
+[
+"average (arithmetic mean)",
+"the sum of the values divided by how many there are",
+"গড়",
+"অ্যাভারেজ (অ্যারিথমেটিক মিন)"
+]
 ]
 },
 {
@@ -158,7 +343,17 @@ window.GRE_DATA = {
 ],
 "ans": [
 3
-]
+],
+"topic": "Algebra",
+"sub": "Quadratic equations",
+"concept": "Never divide by a variable that could be 0. Factor: x(x − 2) = 0.",
+"why": [
+"Only if x = 2.",
+"Only if x = 0.",
+"x is never 1 here.",
+"Correct: x = 0 or x = 2."
+],
+"words": []
 },
 {
 "id": "Q009",
@@ -178,6 +373,29 @@ window.GRE_DATA = {
 ],
 "ans": [
 1
+],
+"topic": "Data Analysis",
+"sub": "Probability",
+"concept": "P(exactly k heads in n tosses) = C(n, k)/2ⁿ.",
+"why": [
+"0.3125 is smaller than 1/3.",
+"Correct: 20/64 = 0.3125 < 0.333.",
+"They are not equal.",
+"Both values are fixed numbers."
+],
+"words": [
+[
+"probability",
+"how likely an event is, from 0 to 1",
+"সম্ভাবনা",
+"প্রোবাবিলিটি"
+],
+[
+"combination",
+"a selection where order does not matter",
+"সমাবেশ",
+"কম্বিনেশন"
+]
 ]
 },
 {
@@ -198,7 +416,17 @@ window.GRE_DATA = {
 ],
 "ans": [
 1
-]
+],
+"topic": "Geometry",
+"sub": "Triangles",
+"concept": "Triangle inequality: |a − b| < third side < a + b.",
+"why": [
+"x can never reach 17.",
+"Correct: x < 17 always.",
+"x = 17 would make a flat 'triangle'.",
+"Every allowed x is below 17."
+],
+"words": []
 },
 {
 "id": "Q011",
@@ -218,6 +446,23 @@ window.GRE_DATA = {
 ],
 "ans": [
 2
+],
+"topic": "Arithmetic",
+"sub": "Percents",
+"concept": "p% = p/100. 0.1% = 0.001 = 10⁻³.",
+"why": [
+"A equals 1 exactly.",
+"A equals 1 exactly.",
+"Correct: 10⁻³ × 10⁻³ × 10⁶ = 1.",
+"It is a fixed calculation."
+],
+"words": [
+[
+"percent",
+"out of 100",
+"শতাংশ",
+"পারসেন্ট"
+]
 ]
 },
 {
@@ -238,6 +483,35 @@ window.GRE_DATA = {
 ],
 "ans": [
 1
+],
+"topic": "Arithmetic",
+"sub": "Fractions",
+"concept": "Adding the same positive number to the top and bottom moves a fraction toward 1.",
+"why": [
+"A fraction above 1 gets smaller, not bigger.",
+"Correct: e.g. 3/2 < 2/1.",
+"They are equal only if a = b, which is not allowed.",
+"The direction is always the same when a > b > 0."
+],
+"words": [
+[
+"fraction",
+"a part of a whole, written a/b",
+"ভগ্নাংশ",
+"ফ্র্যাকশন"
+],
+[
+"numerator",
+"the top number of a fraction",
+"লব",
+"নিউমারেটর"
+],
+[
+"denominator",
+"the bottom number of a fraction",
+"হর",
+"ডিনমিনেটর"
+]
 ]
 },
 {
@@ -258,6 +532,23 @@ window.GRE_DATA = {
 ],
 "ans": [
 2
+],
+"topic": "Arithmetic",
+"sub": "Percent change",
+"concept": "Successive changes multiply: ×1.2 then ×0.8 = ×0.96.",
+"why": [
+"Final price is exactly 96%.",
+"Final price is exactly 96%.",
+"Correct: 1.2 × 0.8 = 0.96.",
+"It does not depend on the original price."
+],
+"words": [
+[
+"percent",
+"out of 100",
+"শতাংশ",
+"পারসেন্ট"
+]
 ]
 },
 {
@@ -278,6 +569,35 @@ window.GRE_DATA = {
 ],
 "ans": [
 2
+],
+"topic": "Algebra",
+"sub": "Coordinate geometry",
+"concept": "Slope m = (y₂ − y₁)/(x₂ − x₁). x-intercept: set y = 0.",
+"why": [
+"Both are 3.5.",
+"Both are 3.5.",
+"Correct: slope −2, y = 0 at x = 3.5.",
+"The line is fully fixed by two points."
+],
+"words": [
+[
+"slope",
+"steepness of a line: rise ÷ run",
+"ঢাল",
+"স্লোপ"
+],
+[
+"intercept",
+"where a line crosses an axis",
+"ছেদক",
+"ইন্টারসেপ্ট"
+],
+[
+"coordinate plane",
+"the xy-plane with x- and y-axes",
+"স্থানাঙ্ক তল",
+"কোঅর্ডিনেট প্লেন"
+]
 ]
 },
 {
@@ -298,6 +618,23 @@ window.GRE_DATA = {
 ],
 "ans": [
 3
+],
+"topic": "Algebra",
+"sub": "Maximum of a product",
+"concept": "With x + y fixed, xy is largest when x = y (here 5 × 5 = 25).",
+"why": [
+"xy can never exceed 25.",
+"Not always: xy = 25 when x = y = 5.",
+"Only when x = y = 5.",
+"Correct: xy ≤ 25, sometimes equal, sometimes less."
+],
+"words": [
+[
+"positive",
+"greater than 0",
+"ধনাত্মক",
+"পজিটিভ"
+]
 ]
 },
 {
@@ -319,6 +656,24 @@ window.GRE_DATA = {
 ],
 "ans": [
 1
+],
+"topic": "Arithmetic",
+"sub": "Exponents",
+"concept": "Write everything as a power of the same base, then equate exponents.",
+"why": [
+"2 gives 2^(3·2+2) = 2⁸ ≠ 2⁹.",
+"Correct: 3x + 2 = 9 → x = 7/3.",
+"3 gives 2¹¹, too big.",
+"11/3 would need 3x + 2 = 13.",
+"9/2 does not satisfy 3x + 2 = 9."
+],
+"words": [
+[
+"exponent",
+"the small raised number showing repeated multiplication",
+"ঘাত, সূচক",
+"এক্সপোনেন্ট"
+]
 ]
 },
 {
@@ -340,6 +695,24 @@ window.GRE_DATA = {
 ],
 "ans": [
 3
+],
+"topic": "Data Analysis",
+"sub": "Mean",
+"concept": "Sum = average × count. Removed value = old sum − new sum.",
+"why": [
+"2 is the difference of the averages, not of the sums.",
+"16 is the new average, not the removed number.",
+"18 is the old average.",
+"Correct: 90 − 64 = 26.",
+"34 does not match 90 − 64."
+],
+"words": [
+[
+"average (arithmetic mean)",
+"the sum of the values divided by how many there are",
+"গড়",
+"অ্যাভারেজ (অ্যারিথমেটিক মিন)"
+]
 ]
 },
 {
@@ -361,6 +734,24 @@ window.GRE_DATA = {
 ],
 "ans": [
 1
+],
+"topic": "Algebra",
+"sub": "Work and rates",
+"concept": "Add rates (jobs per hour); a drain has a negative rate. Time = 1 ÷ total rate.",
+"why": [
+"4 is too fast even without the drain (that would be 3.6).",
+"Correct: 1/6 + 1/9 − 1/12 = 7/36 → 36/7 h.",
+"6 is pipe A alone; the drain slows it.",
+"36/5 uses the wrong combined rate.",
+"9 is pipe B alone."
+],
+"words": [
+[
+"rate",
+"amount per unit of time",
+"হার",
+"রেট"
+]
 ]
 },
 {
@@ -382,6 +773,36 @@ window.GRE_DATA = {
 ],
 "ans": [
 2
+],
+"topic": "Data Analysis",
+"sub": "Counting with overlaps",
+"concept": "|A or B| = |A| + |B| − |A and B|. Overlap uses the LCM.",
+"why": [
+"50 counts only multiples of 6.",
+"75 counts only multiples of 4.",
+"Correct: 75 + 50 − 25 = 100.",
+"125 forgets to subtract the overlap.",
+"150 adds the overlap instead of subtracting."
+],
+"words": [
+[
+"multiple",
+"the result of multiplying a number by an integer",
+"গুণিতক",
+"মাল্টিপল"
+],
+[
+"inclusive",
+"including both end numbers",
+"দুই প্রান্তসহ",
+"ইনক্লুসিভ"
+],
+[
+"least common multiple",
+"the smallest number both numbers divide",
+"লঘিষ্ঠ সাধারণ গুণিতক (লসাগু)",
+"লিস্ট কমন মাল্টিপল"
+]
 ]
 },
 {
@@ -403,6 +824,24 @@ window.GRE_DATA = {
 ],
 "ans": [
 2
+],
+"topic": "Data Analysis",
+"sub": "Combinations",
+"concept": "'At least one' = total − 'none'. C(n, k) = n!/(k!(n − k)!).",
+"why": [
+"40 counts only committees with exactly one woman.",
+"64 does not come from a valid count.",
+"Correct: 84 − 10 = 74.",
+"80 subtracts the wrong group.",
+"84 is all committees, including all-men ones."
+],
+"words": [
+[
+"combination",
+"a selection where order does not matter",
+"সমাবেশ",
+"কম্বিনেশন"
+]
 ]
 },
 {
@@ -424,6 +863,30 @@ window.GRE_DATA = {
 ],
 "ans": [
 1
+],
+"topic": "Algebra",
+"sub": "Rates (average speed)",
+"concept": "Average speed = total distance ÷ total time. For equal distances: 2ab/(a + b).",
+"why": [
+"45 is not the harmonic mean.",
+"Correct: 2·40·60/100 = 48.",
+"50 is the simple average, a trap.",
+"52 is too high.",
+"55 is too high."
+],
+"words": [
+[
+"rate",
+"amount per unit of time",
+"হার",
+"রেট"
+],
+[
+"average (arithmetic mean)",
+"the sum of the values divided by how many there are",
+"গড়",
+"অ্যাভারেজ (অ্যারিথমেটিক মিন)"
+]
 ]
 },
 {
@@ -445,6 +908,42 @@ window.GRE_DATA = {
 ],
 "ans": [
 2
+],
+"topic": "Geometry",
+"sub": "Right triangles",
+"concept": "3-4-5 scaled: legs 15 and 20. Area = ½ × base × height.",
+"why": [
+"75 halves the area twice.",
+"120 is not ½ × 15 × 20.",
+"Correct: ½ × 15 × 20 = 150.",
+"300 forgets the ½.",
+"600 multiplies the wrong sides."
+],
+"words": [
+[
+"right triangle",
+"a triangle with a 90° angle",
+"সমকোণী ত্রিভুজ",
+"রাইট ট্রায়াঙ্গল"
+],
+[
+"hypotenuse",
+"the longest side of a right triangle",
+"অতিভুজ",
+"হাইপটেনিউজ"
+],
+[
+"ratio",
+"a comparison of two amounts, a : b",
+"অনুপাত",
+"রেশিও"
+],
+[
+"area",
+"the space inside a flat shape",
+"ক্ষেত্রফল",
+"এরিয়া"
+]
 ]
 },
 {
@@ -466,6 +965,30 @@ window.GRE_DATA = {
 ],
 "ans": [
 2
+],
+"topic": "Algebra",
+"sub": "Circle equations",
+"concept": "Complete the square: (x − h)² + (y − k)² = r².",
+"why": [
+"3 is the x-coordinate of the center.",
+"4 is the y-distance of the center.",
+"Correct: r² = 25 → r = 5.",
+"7 is 3 + 4, not a radius.",
+"25 is r², not r."
+],
+"words": [
+[
+"radius",
+"distance from the center of a circle to its edge",
+"ব্যাসার্ধ",
+"রেডিয়াস"
+],
+[
+"coordinate plane",
+"the xy-plane with x- and y-axes",
+"স্থানাঙ্ক তল",
+"কোঅর্ডিনেট প্লেন"
+]
 ]
 },
 {
@@ -487,6 +1010,36 @@ window.GRE_DATA = {
 ],
 "ans": [
 2
+],
+"topic": "Arithmetic",
+"sub": "Sums of sequences",
+"concept": "Sum = number of terms × (first + last)/2. Terms from a to b: b − a + 1.",
+"why": [
+"9,950 uses 99 terms.",
+"10,000 uses the wrong average.",
+"Correct: 100 × 100.5 = 10,050.",
+"10,100 uses 101 terms.",
+"20,100 is a different sum."
+],
+"words": [
+[
+"sequence",
+"an ordered list of numbers",
+"অনুক্রম, ধারা",
+"সিকোয়েন্স"
+],
+[
+"inclusive",
+"including both end numbers",
+"দুই প্রান্তসহ",
+"ইনক্লুসিভ"
+],
+[
+"integer",
+"a whole number: ..., −2, −1, 0, 1, 2, ...",
+"পূর্ণসংখ্যা",
+"ইন্টিজার"
+]
 ]
 },
 {
@@ -508,6 +1061,36 @@ window.GRE_DATA = {
 ],
 "ans": [
 1
+],
+"topic": "Algebra",
+"sub": "Absolute value inequalities",
+"concept": "|A| < k ⇔ −k < A < k.",
+"why": [
+"5 forgets 0.",
+"Correct: x = 0, 1, 2, 3, 4, 5.",
+"7 includes an endpoint (−1 or 6), but the inequality is strict.",
+"11 counts the wrong range.",
+"12 counts the wrong range."
+],
+"words": [
+[
+"absolute value",
+"the distance of a number from 0, always ≥ 0",
+"পরম মান",
+"অ্যাবসলিউট ভ্যালু"
+],
+[
+"inequality",
+"a statement using <, >, ≤ or ≥",
+"অসমতা",
+"ইনইকুয়ালিটি"
+],
+[
+"integer",
+"a whole number: ..., −2, −1, 0, 1, 2, ...",
+"পূর্ণসংখ্যা",
+"ইন্টিজার"
+]
 ]
 },
 {
@@ -529,6 +1112,30 @@ window.GRE_DATA = {
 ],
 "ans": [
 1
+],
+"topic": "Arithmetic",
+"sub": "Compound interest",
+"concept": "Value = P(1 + r/n)ⁿᵗ. Semiannual: n = 2.",
+"why": [
+"$1,100 is simple interest.",
+"Correct: 1000 × 1.05² = 1,102.50.",
+"$1,105 is not a compound result here.",
+"$1,110.25 uses the wrong period.",
+"$1,210 is 10% for two years."
+],
+"words": [
+[
+"compound interest",
+"interest earned on both the money and earlier interest",
+"চক্রবৃদ্ধি সুদ",
+"কম্পাউন্ড ইন্টারেস্ট"
+],
+[
+"percent",
+"out of 100",
+"শতাংশ",
+"পারসেন্ট"
+]
 ]
 },
 {
@@ -550,6 +1157,24 @@ window.GRE_DATA = {
 ],
 "ans": [
 1
+],
+"topic": "Arithmetic",
+"sub": "Ratios",
+"concept": "Write the parts as 3k and 5k, then use the new condition.",
+"why": [
+"24 is the class size before the boys joined.",
+"Correct: k = 3, now 15 + 15 = 30.",
+"32 does not fit the ratio.",
+"36 does not fit.",
+"40 does not fit."
+],
+"words": [
+[
+"ratio",
+"a comparison of two amounts, a : b",
+"অনুপাত",
+"রেশিও"
+]
 ]
 },
 {
@@ -571,6 +1196,36 @@ window.GRE_DATA = {
 ],
 "ans": [
 3
+],
+"topic": "Arithmetic",
+"sub": "Remainders",
+"concept": "Replace n by the smallest number that fits (here n = 5).",
+"why": [
+"1 is a calculation slip.",
+"2 is a calculation slip.",
+"4 adds the 4 without the 3n part.",
+"Correct: 19 = 2·7 + 5.",
+"6 is a calculation slip."
+],
+"words": [
+[
+"remainder",
+"what is left over after division",
+"ভাগশেষ",
+"রিমেইন্ডার"
+],
+[
+"positive",
+"greater than 0",
+"ধনাত্মক",
+"পজিটিভ"
+],
+[
+"integer",
+"a whole number: ..., −2, −1, 0, 1, 2, ...",
+"পূর্ণসংখ্যা",
+"ইন্টিজার"
+]
 ]
 },
 {
@@ -592,6 +1247,24 @@ window.GRE_DATA = {
 ],
 "ans": [
 0
+],
+"topic": "Algebra",
+"sub": "Functions",
+"concept": "Replace every x with (a + 2), using brackets, then simplify.",
+"why": [
+"Correct: a² + 4a + 4 − 4a − 8 = a² − 4.",
+"(a − 2)² is a different expression.",
+"Sign error on the constant.",
+"Drops the a² + 4a correctly but mishandles −4a.",
+"Wrong constant."
+],
+"words": [
+[
+"function",
+"a rule that gives one output for each input",
+"ফাংশন, অপেক্ষক",
+"ফাংশন"
+]
 ]
 },
 {
@@ -613,6 +1286,24 @@ window.GRE_DATA = {
 ],
 "ans": [
 1
+],
+"topic": "Data Analysis",
+"sub": "Probability with dice",
+"concept": "Count ordered pairs out of 36.",
+"why": [
+"1/9 = 4/36 misses one pair.",
+"Correct: 5/36.",
+"1/6 is the chance of a sum of 7.",
+"7/36 counts too many pairs.",
+"2/9 = 8/36 double-counts."
+],
+"words": [
+[
+"probability",
+"how likely an event is, from 0 to 1",
+"সম্ভাবনা",
+"প্রোবাবিলিটি"
+]
 ]
 },
 {
@@ -639,6 +1330,32 @@ window.GRE_DATA = {
 2,
 4,
 5
+],
+"topic": "Algebra",
+"sub": "Absolute value",
+"concept": "|x − 3| is the distance from x to 3.",
+"why": [
+"−2 is 5 away from 3, more than 4.",
+"Correct: distance 4.",
+"Correct: distance 3.",
+"1 is only 2 away; we need more than 2.",
+"Correct: distance 3.",
+"Correct: distance 4.",
+"8 is 5 away."
+],
+"words": [
+[
+"absolute value",
+"the distance of a number from 0, always ≥ 0",
+"পরম মান",
+"অ্যাবসলিউট ভ্যালু"
+],
+[
+"integer",
+"a whole number: ..., −2, −1, 0, 1, 2, ...",
+"পূর্ণসংখ্যা",
+"ইন্টিজার"
+]
 ]
 },
 {
@@ -666,6 +1383,38 @@ window.GRE_DATA = {
 3,
 5,
 6
+],
+"topic": "Arithmetic",
+"sub": "Factors",
+"concept": "d divides N if each prime power in d is at most the power in N (2⁴·3²·5).",
+"why": [
+"Correct: 2²·3.",
+"25 needs 5², N has only one 5.",
+"Correct: 2³·5.",
+"Correct: 3²·5.",
+"64 needs 2⁶, N has 2⁴.",
+"Correct: 2·3²·5.",
+"Correct: 2⁴·3²."
+],
+"words": [
+[
+"factor",
+"a number that divides another with no remainder",
+"উৎপাদক",
+"ফ্যাক্টর"
+],
+[
+"prime",
+"a number greater than 1 with exactly two divisors, 1 and itself",
+"মৌলিক সংখ্যা",
+"প্রাইম"
+],
+[
+"exponent",
+"the small raised number showing repeated multiplication",
+"ঘাত, সূচক",
+"এক্সপোনেন্ট"
+]
 ]
 },
 {
@@ -690,6 +1439,25 @@ window.GRE_DATA = {
 1,
 2,
 3
+],
+"topic": "Geometry",
+"sub": "Triangle inequality",
+"concept": "Third side x: 4 < x < 14, so perimeter 14 + x is between 18 and 28.",
+"why": [
+"18 needs x = 4: a flat triangle.",
+"Correct: x = 5.",
+"Correct: x = 9.",
+"Correct: x = 13.",
+"28 needs x = 14: flat.",
+"30 needs x = 16: too long."
+],
+"words": [
+[
+"perimeter",
+"the total length around a shape",
+"পরিসীমা",
+"পেরিমিটার"
+]
 ]
 },
 {
@@ -715,6 +1483,37 @@ window.GRE_DATA = {
 1,
 3,
 4
+],
+"topic": "Algebra",
+"sub": "Signs and inequalities",
+"concept": "xy < 0 → opposite signs; x > y → x positive, y negative.",
+"why": [
+"Correct.",
+"Correct.",
+"Fails for x = 1, y = −5.",
+"Correct: positive minus negative.",
+"Correct: opposite signs.",
+"Fails for x = 1, y = −5."
+],
+"words": [
+[
+"inequality",
+"a statement using <, >, ≤ or ≥",
+"অসমতা",
+"ইনইকুয়ালিটি"
+],
+[
+"positive",
+"greater than 0",
+"ধনাত্মক",
+"পজিটিভ"
+],
+[
+"negative",
+"less than 0",
+"ঋণাত্মক",
+"নেগেটিভ"
+]
 ]
 },
 {
@@ -738,6 +1537,24 @@ window.GRE_DATA = {
 2,
 3,
 4
+],
+"topic": "Data Analysis",
+"sub": "Median",
+"concept": "With 7 numbers, the median is the 4th after sorting.",
+"why": [
+"With 3 the median is 4.",
+"With 4.5 the median is 4.5.",
+"Correct: median 5.",
+"Correct: median stays 5.",
+"Correct: median stays 5."
+],
+"words": [
+[
+"median",
+"the middle value after sorting",
+"মধ্যমা",
+"মিডিয়ান"
+]
 ]
 },
 {
@@ -762,6 +1579,31 @@ window.GRE_DATA = {
 2,
 4,
 5
+],
+"topic": "Arithmetic",
+"sub": "Fractions and decimals",
+"concept": "Convert to decimals: 1/3 ≈ 0.3333.",
+"why": [
+"0.33 is just below 1/3.",
+"5/16 = 0.3125.",
+"Correct: 0.35.",
+"√0.1 ≈ 0.316.",
+"Correct: 0.36.",
+"Correct: ≈ 0.345."
+],
+"words": [
+[
+"fraction",
+"a part of a whole, written a/b",
+"ভগ্নাংশ",
+"ফ্র্যাকশন"
+],
+[
+"square root",
+"a number that gives the original when multiplied by itself",
+"বর্গমূল",
+"স্কয়ার রুট"
+]
 ]
 },
 {
@@ -786,6 +1628,37 @@ window.GRE_DATA = {
 0,
 1,
 4
+],
+"topic": "Arithmetic",
+"sub": "Odd and even",
+"concept": "odd + odd = even; odd × odd = odd; even × anything = even.",
+"why": [
+"Correct: odd + odd.",
+"Correct: odd + 1.",
+"odd × odd = odd.",
+"odd × odd = odd.",
+"Correct: even × even.",
+"Always odd."
+],
+"words": [
+[
+"odd",
+"not divisible by 2",
+"বিজোড়",
+"অড"
+],
+[
+"even",
+"divisible by 2",
+"জোড়",
+"ইভেন"
+],
+[
+"integer",
+"a whole number: ..., −2, −1, 0, 1, 2, ...",
+"পূর্ণসংখ্যা",
+"ইন্টিজার"
+]
 ]
 },
 {
@@ -811,6 +1684,37 @@ window.GRE_DATA = {
 2,
 4,
 5
+],
+"topic": "Geometry",
+"sub": "Rectangles",
+"concept": "Length + width = 10 with integer sides: list all pairs.",
+"why": [
+"Correct: 1 × 9.",
+"No integer pair gives 10.",
+"Correct: 2 × 8.",
+"No integer pair gives 20.",
+"Correct: 4 × 6.",
+"Correct: 5 × 5."
+],
+"words": [
+[
+"perimeter",
+"the total length around a shape",
+"পরিসীমা",
+"পেরিমিটার"
+],
+[
+"area",
+"the space inside a flat shape",
+"ক্ষেত্রফল",
+"এরিয়া"
+],
+[
+"integer",
+"a whole number: ..., −2, −1, 0, 1, 2, ...",
+"পূর্ণসংখ্যা",
+"ইন্টিজার"
+]
 ]
 },
 {
@@ -824,7 +1728,25 @@ window.GRE_DATA = {
 "ansText": "50",
 "kind": "ne",
 "val": 50.0,
-"unit": ""
+"unit": "",
+"topic": "Arithmetic",
+"sub": "Percent (discount)",
+"concept": "Sale price = original × (1 − discount). Divide to go back.",
+"traps": "Common trap: 40 × 1.2 = 48 (wrong base).",
+"words": [
+[
+"discount",
+"a reduction in price",
+"মূল্যছাড়",
+"ডিসকাউন্ট"
+],
+[
+"percent",
+"out of 100",
+"শতাংশ",
+"পারসেন্ট"
+]
+]
 },
 {
 "id": "Q040",
@@ -837,7 +1759,12 @@ window.GRE_DATA = {
 "ansText": "4.5 (or 9/2)",
 "kind": "ne",
 "val": 4.5,
-"unit": ""
+"unit": "",
+"topic": "Algebra",
+"sub": "Linear equations",
+"concept": "Use a common denominator: 3/x = 6/(2x).",
+"traps": "Trap: adding to get 6/(3x).",
+"words": []
 },
 {
 "id": "Q041",
@@ -850,7 +1777,19 @@ window.GRE_DATA = {
 "ansText": "189",
 "kind": "ne",
 "val": 189.0,
-"unit": ""
+"unit": "",
+"topic": "Algebra",
+"sub": "Geometric sequences",
+"concept": "Sum of first n terms = a(rⁿ − 1)/(r − 1).",
+"traps": "Traps: 96 (only the 6th term), 381 (7 terms).",
+"words": [
+[
+"sequence",
+"an ordered list of numbers",
+"অনুক্রম, ধারা",
+"সিকোয়েন্স"
+]
+]
 },
 {
 "id": "Q042",
@@ -863,7 +1802,19 @@ window.GRE_DATA = {
 "ansText": "10",
 "kind": "ne",
 "val": 10.0,
-"unit": ""
+"unit": "",
+"topic": "Algebra",
+"sub": "Distance formula",
+"concept": "d = √((x₂ − x₁)² + (y₂ − y₁)²).",
+"traps": "Trap: 14 (adding 6 + 8 instead of using Pythagoras).",
+"words": [
+[
+"coordinate plane",
+"the xy-plane with x- and y-axes",
+"স্থানাঙ্ক তল",
+"কোঅর্ডিনেট প্লেন"
+]
+]
 },
 {
 "id": "Q043",
@@ -876,7 +1827,25 @@ window.GRE_DATA = {
 "ansText": "135",
 "kind": "ne",
 "val": 135.0,
-"unit": ""
+"unit": "",
+"topic": "Geometry",
+"sub": "Polygons",
+"concept": "Sum of interior angles = (n − 2) × 180°; each exterior angle = 360°/n.",
+"traps": "Traps: 1080 (the sum), 45 (the exterior angle).",
+"words": [
+[
+"regular polygon",
+"a shape with all sides and angles equal",
+"সুষম বহুভুজ",
+"রেগুলার পলিগন"
+],
+[
+"interior angle",
+"an angle inside a polygon",
+"অন্তঃকোণ",
+"ইন্টেরিয়র অ্যাঙ্গেল"
+]
+]
 },
 {
 "id": "Q044",
@@ -889,7 +1858,19 @@ window.GRE_DATA = {
 "ansText": "2/15 (or 12/90)",
 "kind": "frac",
 "val": 0.13333333333333333,
-"unit": ""
+"unit": "",
+"topic": "Data Analysis",
+"sub": "Probability without replacement",
+"concept": "Multiply the chances step by step, reducing both counts.",
+"traps": "Trap: 4/25 (with replacement).",
+"words": [
+[
+"probability",
+"how likely an event is, from 0 to 1",
+"সম্ভাবনা",
+"প্রোবাবিলিটি"
+]
+]
 },
 {
 "id": "Q045",
@@ -902,7 +1883,25 @@ window.GRE_DATA = {
 "ansText": "10",
 "kind": "ne",
 "val": 10.0,
-"unit": ""
+"unit": "",
+"topic": "Algebra",
+"sub": "Mixtures",
+"concept": "The amount of the dissolved part stays the same when water is added.",
+"traps": "Trap: 30 (total final volume, not water added).",
+"words": [
+[
+"solution (mixture)",
+"a liquid with something dissolved in it",
+"দ্রবণ",
+"সলিউশন"
+],
+[
+"percent",
+"out of 100",
+"শতাংশ",
+"পারসেন্ট"
+]
+]
 },
 {
 "id": "Q046",
@@ -915,7 +1914,19 @@ window.GRE_DATA = {
 "ansText": "30",
 "kind": "ne",
 "val": 30.0,
-"unit": ""
+"unit": "",
+"topic": "Data Analysis",
+"sub": "Arrangements with repeats",
+"concept": "n!/(a!·b!…) for repeated letters.",
+"traps": "Traps: 120 (5!), 60 (only one repeat removed).",
+"words": [
+[
+"permutation",
+"an arrangement where order matters",
+"বিন্যাস",
+"পারমিউটেশন"
+]
+]
 },
 {
 "id": "Q047",
@@ -928,7 +1939,19 @@ window.GRE_DATA = {
 "ansText": "5",
 "kind": "ne",
 "val": 5.0,
-"unit": ""
+"unit": "",
+"topic": "Algebra",
+"sub": "Work and rates",
+"concept": "Rate per worker × workers × time = work.",
+"traps": "Trap: 10 (doubling the time).",
+"words": [
+[
+"rate",
+"amount per unit of time",
+"হার",
+"রেট"
+]
+]
 },
 {
 "id": "Q048",
@@ -942,7 +1965,19 @@ window.GRE_DATA = {
 "group": "D1",
 "kind": "ne",
 "val": 20.0,
-"unit": "%"
+"unit": "%",
+"topic": "Data Analysis",
+"sub": "Percent change from a table",
+"concept": "Percent change = (new − old)/old × 100.",
+"traps": "Trap: 16.7 (dividing by the new value).",
+"words": [
+[
+"percent",
+"out of 100",
+"শতাংশ",
+"পারসেন্ট"
+]
+]
 },
 {
 "id": "Q049",
@@ -956,7 +1991,19 @@ window.GRE_DATA = {
 "group": "D1",
 "kind": "ne",
 "val": 53.4,
-"unit": ""
+"unit": "",
+"topic": "Data Analysis",
+"sub": "Mean from a table",
+"concept": "Mean = sum ÷ count.",
+"traps": "Trap: 267 (the sum).",
+"words": [
+[
+"average (arithmetic mean)",
+"the sum of the values divided by how many there are",
+"গড়",
+"অ্যাভারেজ (অ্যারিথমেটিক মিন)"
+]
+]
 },
 {
 "id": "Q050",
@@ -977,6 +2024,23 @@ window.GRE_DATA = {
 ],
 "ans": [
 2
+],
+"topic": "Data Analysis",
+"sub": "Comparing percent changes",
+"concept": "Compare percent, not dollar, changes.",
+"why": [
+"2022: +25%.",
+"2023: −10% (a fall).",
+"Correct: 2024: +33.3%.",
+"2025: +20%."
+],
+"words": [
+[
+"percent",
+"out of 100",
+"শতাংশ",
+"পারসেন্ট"
+]
 ]
 },
 {
@@ -997,6 +2061,29 @@ window.GRE_DATA = {
 ],
 "ans": [
 3
+],
+"topic": "Algebra",
+"sub": "Powers of negative numbers",
+"concept": "Test −1, a big negative (−2) and a fraction (−0.5).",
+"why": [
+"Only for −1 < x < 0 (e.g. −0.5).",
+"Only for x < −1 (e.g. −2).",
+"Only at x = −1.",
+"Correct: all three happen."
+],
+"words": [
+[
+"negative",
+"less than 0",
+"ঋণাত্মক",
+"নেগেটিভ"
+],
+[
+"exponent",
+"the small raised number showing repeated multiplication",
+"ঘাত, সূচক",
+"এক্সপোনেন্ট"
+]
 ]
 },
 {
@@ -1017,6 +2104,29 @@ window.GRE_DATA = {
 ],
 "ans": [
 2
+],
+"topic": "Arithmetic",
+"sub": "Units digits",
+"concept": "Units digits of powers repeat in cycles (3: 3, 9, 7, 1; 7: 7, 9, 3, 1).",
+"why": [
+"Both end in 1.",
+"Both end in 1.",
+"Correct: 40 is a multiple of 4, so both end in 1.",
+"The cycle fixes the answer."
+],
+"words": [
+[
+"units digit",
+"the last digit of a number",
+"একক অঙ্ক",
+"ইউনিটস ডিজিট"
+],
+[
+"exponent",
+"the small raised number showing repeated multiplication",
+"ঘাত, সূচক",
+"এক্সপোনেন্ট"
+]
 ]
 },
 {
@@ -1037,6 +2147,29 @@ window.GRE_DATA = {
 ],
 "ans": [
 0
+],
+"topic": "Arithmetic",
+"sub": "Rationalizing",
+"concept": "Multiply by the conjugate: 1/(√5 − 2) = √5 + 2.",
+"why": [
+"Correct: √5 + 2 ≈ 4.236.",
+"4.236 > 4.2.",
+"They differ.",
+"√5 is a fixed number."
+],
+"words": [
+[
+"square root",
+"a number that gives the original when multiplied by itself",
+"বর্গমূল",
+"স্কয়ার রুট"
+],
+[
+"denominator",
+"the bottom number of a fraction",
+"হর",
+"ডিনমিনেটর"
+]
 ]
 },
 {
@@ -1057,6 +2190,29 @@ window.GRE_DATA = {
 ],
 "ans": [
 2
+],
+"topic": "Data Analysis",
+"sub": "Scaling data",
+"concept": "Multiply every value by k → SD × k. Add c → SD unchanged.",
+"why": [
+"New SD is exactly 1.1 × old.",
+"New SD is exactly 1.1 × old.",
+"Correct.",
+"The rule always holds."
+],
+"words": [
+[
+"standard deviation",
+"a measure of how spread out the values are",
+"আদর্শ বিচ্যুতি",
+"স্ট্যান্ডার্ড ডিভিয়েশন"
+],
+[
+"percent",
+"out of 100",
+"শতাংশ",
+"পারসেন্ট"
+]
 ]
 },
 {
@@ -1077,6 +2233,23 @@ window.GRE_DATA = {
 ],
 "ans": [
 2
+],
+"topic": "Data Analysis",
+"sub": "Combinations",
+"concept": "C(n, k) = C(n, n − k).",
+"why": [
+"Both are 210.",
+"Both are 210.",
+"Correct: choosing 4 = leaving out 6.",
+"Both are fixed numbers."
+],
+"words": [
+[
+"combination",
+"a selection where order does not matter",
+"সমাবেশ",
+"কম্বিনেশন"
+]
 ]
 },
 {
@@ -1097,7 +2270,17 @@ window.GRE_DATA = {
 ],
 "ans": [
 1
-]
+],
+"topic": "Geometry",
+"sub": "Triangles: sides and angles",
+"concept": "The larger angle is opposite the longer side.",
+"why": [
+"BC faces the smaller angle (50°).",
+"Correct: AC faces 60°.",
+"Angles differ, so sides differ.",
+"The angles decide it."
+],
+"words": []
 },
 {
 "id": "Q057",
@@ -1117,6 +2300,23 @@ window.GRE_DATA = {
 ],
 "ans": [
 0
+],
+"topic": "Arithmetic",
+"sub": "Prime numbers",
+"concept": "List prime pairs with the given sum. 2 is the only even prime.",
+"why": [
+"Correct: 51 and 91 are both > 50.",
+"Both products exceed 50.",
+"Neither product is 50.",
+"All cases give A greater."
+],
+"words": [
+[
+"prime",
+"a number greater than 1 with exactly two divisors, 1 and itself",
+"মৌলিক সংখ্যা",
+"প্রাইম"
+]
 ]
 },
 {
@@ -1137,6 +2337,23 @@ window.GRE_DATA = {
 ],
 "ans": [
 1
+],
+"topic": "Algebra",
+"sub": "Algebraic identities",
+"concept": "(x + y)² = x² + y² + 2xy; compare the leftover 2xy with 0.",
+"why": [
+"2xy is negative, so A is smaller.",
+"Correct: A = B + 2xy with 2xy < 0.",
+"Only if xy = 0, which is excluded.",
+"The sign of xy fixes it."
+],
+"words": [
+[
+"negative",
+"less than 0",
+"ঋণাত্মক",
+"নেগেটিভ"
+]
 ]
 },
 {
@@ -1157,6 +2374,23 @@ window.GRE_DATA = {
 ],
 "ans": [
 1
+],
+"topic": "Algebra",
+"sub": "Rates (time)",
+"concept": "Time = distance ÷ speed; convert to minutes before comparing.",
+"why": [
+"109.1 min < 110 min.",
+"Correct: 100/55 h ≈ 109.1 min.",
+"They differ by about 1 minute.",
+"Both are fixed."
+],
+"words": [
+[
+"rate",
+"amount per unit of time",
+"হার",
+"রেট"
+]
 ]
 },
 {
@@ -1177,6 +2411,23 @@ window.GRE_DATA = {
 ],
 "ans": [
 2
+],
+"topic": "Arithmetic",
+"sub": "Chained ratios",
+"concept": "a/c = (a/b)(b/c).",
+"why": [
+"a/c is exactly 0.3.",
+"a/c is exactly 0.3.",
+"Correct: 3/4 × 2/5 = 0.3.",
+"Fully determined."
+],
+"words": [
+[
+"ratio",
+"a comparison of two amounts, a : b",
+"অনুপাত",
+"রেশিও"
+]
 ]
 },
 {
@@ -1197,6 +2448,41 @@ window.GRE_DATA = {
 ],
 "ans": [
 2
+],
+"topic": "Geometry",
+"sub": "Inscribed square",
+"concept": "Square inside a circle: diagonal = diameter; area = diagonal²/2.",
+"why": [
+"Area is exactly 2.",
+"Area is exactly 2.",
+"Correct: 2²/2 = 2.",
+"Fully determined."
+],
+"words": [
+[
+"inscribed",
+"drawn inside another shape, touching it",
+"অন্তর্লিখিত",
+"ইনস্ক্রাইবড"
+],
+[
+"diagonal",
+"a line joining two opposite corners",
+"কর্ণ",
+"ডায়াগোনাল"
+],
+[
+"diameter",
+"twice the radius; a line across a circle through its center",
+"ব্যাস",
+"ডায়ামিটার"
+],
+[
+"radius",
+"distance from the center of a circle to its edge",
+"ব্যাসার্ধ",
+"রেডিয়াস"
+]
 ]
 },
 {
@@ -1217,6 +2503,29 @@ window.GRE_DATA = {
 ],
 "ans": [
 1
+],
+"topic": "Algebra",
+"sub": "Inequalities",
+"concept": "For x < 0, x + 1/x ≤ −2, with equality only at x = −1.",
+"why": [
+"A is always below −2 here.",
+"Correct.",
+"Equality needs x = −1, excluded.",
+"The inequality holds for every x in the range."
+],
+"words": [
+[
+"inequality",
+"a statement using <, >, ≤ or ≥",
+"অসমতা",
+"ইনইকুয়ালিটি"
+],
+[
+"negative",
+"less than 0",
+"ঋণাত্মক",
+"নেগেটিভ"
+]
 ]
 },
 {
@@ -1237,6 +2546,35 @@ window.GRE_DATA = {
 ],
 "ans": [
 1
+],
+"topic": "Data Analysis",
+"sub": "Mean of evenly spaced numbers",
+"concept": "Mean = (first + last)/2.",
+"why": [
+"151.5 < 152.5.",
+"Correct: (5 + 300)/2 = 152.5 > 151.5.",
+"They differ.",
+"Fully determined."
+],
+"words": [
+[
+"average (arithmetic mean)",
+"the sum of the values divided by how many there are",
+"গড়",
+"অ্যাভারেজ (অ্যারিথমেটিক মিন)"
+],
+[
+"multiple",
+"the result of multiplying a number by an integer",
+"গুণিতক",
+"মাল্টিপল"
+],
+[
+"inclusive",
+"including both end numbers",
+"দুই প্রান্তসহ",
+"ইনক্লুসিভ"
+]
 ]
 },
 {
@@ -1257,6 +2595,23 @@ window.GRE_DATA = {
 ],
 "ans": [
 0
+],
+"topic": "Data Analysis",
+"sub": "Probability: at least one",
+"concept": "P(at least one) = 1 − P(none).",
+"why": [
+"Correct: 1 − (5/6)⁴ ≈ 0.518.",
+"0.518 > 0.5.",
+"They differ.",
+"Fully determined."
+],
+"words": [
+[
+"probability",
+"how likely an event is, from 0 to 1",
+"সম্ভাবনা",
+"প্রোবাবিলিটি"
+]
 ]
 },
 {
@@ -1277,6 +2632,29 @@ window.GRE_DATA = {
 ],
 "ans": [
 0
+],
+"topic": "Algebra",
+"sub": "Quadratics (vertex form)",
+"concept": "a(x − h)² + k with a > 0 has minimum value k.",
+"why": [
+"Correct: minimum −7 > −8.",
+"−7 is greater.",
+"They differ.",
+"Fully determined."
+],
+"words": [
+[
+"vertex",
+"a corner point of a shape or graph",
+"শীর্ষবিন্দু",
+"ভার্টেক্স"
+],
+[
+"function",
+"a rule that gives one output for each input",
+"ফাংশন, অপেক্ষক",
+"ফাংশন"
+]
 ]
 },
 {
@@ -1298,6 +2676,24 @@ window.GRE_DATA = {
 ],
 "ans": [
 2
+],
+"topic": "Algebra",
+"sub": "Algebraic identities",
+"concept": "(x + 1/x)² = x² + 2 + 1/x².",
+"why": [
+"10 is 2 × 5, not a square.",
+"21 subtracts 4.",
+"Correct: 25 − 2 = 23.",
+"25 forgets the middle term 2.",
+"27 adds the 2 instead of subtracting."
+],
+"words": [
+[
+"exponent",
+"the small raised number showing repeated multiplication",
+"ঘাত, সূচক",
+"এক্সপোনেন্ট"
+]
 ]
 },
 {
@@ -1319,6 +2715,24 @@ window.GRE_DATA = {
 ],
 "ans": [
 3
+],
+"topic": "Arithmetic",
+"sub": "Profit per item",
+"concept": "Profit per item = sell price − cost price.",
+"why": [
+"20 gives only $3.33.",
+"30 gives $5.",
+"50 gives $8.33.",
+"Correct: 60 × $1/6 = $10.",
+"120 gives $20."
+],
+"words": [
+[
+"profit",
+"money earned minus money spent",
+"লাভ",
+"প্রফিট"
+]
 ]
 },
 {
@@ -1340,6 +2754,30 @@ window.GRE_DATA = {
 ],
 "ans": [
 3
+],
+"topic": "Arithmetic",
+"sub": "Squares of integers",
+"concept": "100 < n² < 400 ⇔ 10 < |n| < 20.",
+"why": [
+"8 misses values.",
+"9 counts only positive n.",
+"17 misses one value.",
+"Correct: ±11 to ±19.",
+"20 includes ±10 or ±20, but the inequality is strict."
+],
+"words": [
+[
+"integer",
+"a whole number: ..., −2, −1, 0, 1, 2, ...",
+"পূর্ণসংখ্যা",
+"ইন্টিজার"
+],
+[
+"square root",
+"a number that gives the original when multiplied by itself",
+"বর্গমূল",
+"স্কয়ার রুট"
+]
 ]
 },
 {
@@ -1361,6 +2799,24 @@ window.GRE_DATA = {
 ],
 "ans": [
 1
+],
+"topic": "Arithmetic",
+"sub": "Digits of large numbers",
+"concept": "Find the pattern with small powers: 10³ − 30 = 970.",
+"why": [
+"252 forgets the 7.",
+"Correct: 28 × 9 + 7 = 259.",
+"261 miscounts the nines.",
+"270 uses 30 nines.",
+"279 uses 31 nines."
+],
+"words": [
+[
+"units digit",
+"the last digit of a number",
+"একক অঙ্ক",
+"ইউনিটস ডিজিট"
+]
 ]
 },
 {
@@ -1382,6 +2838,30 @@ window.GRE_DATA = {
 ],
 "ans": [
 1
+],
+"topic": "Geometry",
+"sub": "Solids",
+"concept": "Box diagonal = √(l² + w² + h²).",
+"why": [
+"12 is only the longest edge.",
+"Correct: √169 = 13.",
+"15 is not the diagonal.",
+"17 is not the diagonal.",
+"19 is 3 + 4 + 12."
+],
+"words": [
+[
+"diagonal",
+"a line joining two opposite corners",
+"কর্ণ",
+"ডায়াগোনাল"
+],
+[
+"volume",
+"the space inside a solid",
+"আয়তন",
+"ভলিউম"
+]
 ]
 },
 {
@@ -1403,6 +2883,24 @@ window.GRE_DATA = {
 ],
 "ans": [
 3
+],
+"topic": "Data Analysis",
+"sub": "Mean",
+"concept": "Turn averages into sums: 30 − 14 = 16.",
+"why": [
+"3 is 10 − 7.",
+"10 is the average.",
+"14 is x + y.",
+"Correct: 16.",
+"17 is a slip."
+],
+"words": [
+[
+"average (arithmetic mean)",
+"the sum of the values divided by how many there are",
+"গড়",
+"অ্যাভারেজ (অ্যারিথমেটিক মিন)"
+]
 ]
 },
 {
@@ -1424,7 +2922,18 @@ window.GRE_DATA = {
 ],
 "ans": [
 2
-]
+],
+"topic": "Data Analysis",
+"sub": "Overlapping sets",
+"concept": "Total = A + B − both + neither.",
+"why": [
+"5 ignores the 'neither' group.",
+"10 is the 'neither' group.",
+"Correct: 30 + 25 − 40 = 15.",
+"20 is a slip.",
+"25 is the Spanish group."
+],
+"words": []
 },
 {
 "id": "Q073",
@@ -1445,6 +2954,24 @@ window.GRE_DATA = {
 ],
 "ans": [
 1
+],
+"topic": "Algebra",
+"sub": "Work and rates",
+"concept": "Add rates per hour; time = work ÷ total rate.",
+"why": [
+"3.5 h makes only 224.",
+"Correct: 240/64 = 3.75 h.",
+"4 is the average of 3 and 5.",
+"4.25 is a slip.",
+"8 adds the times."
+],
+"words": [
+[
+"rate",
+"amount per unit of time",
+"হার",
+"রেট"
+]
 ]
 },
 {
@@ -1466,6 +2993,24 @@ window.GRE_DATA = {
 ],
 "ans": [
 1
+],
+"topic": "Algebra",
+"sub": "Algebraic identities",
+"concept": "(b − a)² = a² + b² − 2ab.",
+"why": [
+"1 is a slip.",
+"Correct: √4 = 2.",
+"3 is a slip.",
+"4 is (b − a)², not b − a.",
+"6 is a slip."
+],
+"words": [
+[
+"positive",
+"greater than 0",
+"ধনাত্মক",
+"পজিটিভ"
+]
 ]
 },
 {
@@ -1487,6 +3032,42 @@ window.GRE_DATA = {
 ],
 "ans": [
 1
+],
+"topic": "Geometry",
+"sub": "Circles in squares",
+"concept": "Inscribed circle: diameter = side of the square.",
+"why": [
+"Uses the wrong circle area.",
+"Correct: 100 − π·5².",
+"Uses r² = 50.",
+"Uses r = 10 (the side, not the radius).",
+"Wrong order of subtraction."
+],
+"words": [
+[
+"inscribed",
+"drawn inside another shape, touching it",
+"অন্তর্লিখিত",
+"ইনস্ক্রাইবড"
+],
+[
+"radius",
+"distance from the center of a circle to its edge",
+"ব্যাসার্ধ",
+"রেডিয়াস"
+],
+[
+"diameter",
+"twice the radius; a line across a circle through its center",
+"ব্যাস",
+"ডায়ামিটার"
+],
+[
+"area",
+"the space inside a flat shape",
+"ক্ষেত্রফল",
+"এরিয়া"
+]
 ]
 },
 {
@@ -1508,6 +3089,24 @@ window.GRE_DATA = {
 ],
 "ans": [
 1
+],
+"topic": "Arithmetic",
+"sub": "Percent comparisons",
+"concept": "Percent change is always based on the starting value.",
+"why": [
+"15% is a slip.",
+"Correct: 25/125 = 20%.",
+"25% is the symmetric trap.",
+"30% is a slip.",
+"33⅓% is a slip."
+],
+"words": [
+[
+"percent",
+"out of 100",
+"শতাংশ",
+"পারসেন্ট"
+]
 ]
 },
 {
@@ -1529,6 +3128,24 @@ window.GRE_DATA = {
 ],
 "ans": [
 1
+],
+"topic": "Arithmetic",
+"sub": "Exponents",
+"concept": "Write all numbers as powers of 2: 2¹¹/2¹³.",
+"why": [
+"1/8 = 2⁻³.",
+"Correct: 2⁻² = 1/4.",
+"1/2 forgets the 4.",
+"2 inverts the fraction.",
+"4 inverts it."
+],
+"words": [
+[
+"exponent",
+"the small raised number showing repeated multiplication",
+"ঘাত, সূচক",
+"এক্সপোনেন্ট"
+]
 ]
 },
 {
@@ -1550,6 +3167,30 @@ window.GRE_DATA = {
 ],
 "ans": [
 2
+],
+"topic": "Algebra",
+"sub": "Quadratic functions",
+"concept": "Plug each point into y = ax² + bx + c; x = 0 gives c.",
+"why": [
+"−1 fails the equations.",
+"0 fails the equations.",
+"Correct: a = 1.",
+"2 fails.",
+"3 is c, not a."
+],
+"words": [
+[
+"function",
+"a rule that gives one output for each input",
+"ফাংশন, অপেক্ষক",
+"ফাংশন"
+],
+[
+"coordinate plane",
+"the xy-plane with x- and y-axes",
+"স্থানাঙ্ক তল",
+"কোঅর্ডিনেট প্লেন"
+]
 ]
 },
 {
@@ -1571,6 +3212,36 @@ window.GRE_DATA = {
 ],
 "ans": [
 3
+],
+"topic": "Arithmetic",
+"sub": "Consecutive integers",
+"concept": "For consecutive numbers, the mean is the middle value.",
+"why": [
+"31 is the smallest.",
+"33 is second.",
+"35 is third.",
+"Correct: 37.",
+"39 is too big."
+],
+"words": [
+[
+"consecutive",
+"following one after another without gaps",
+"পরপর, ক্রমিক",
+"কনসিকিউটিভ"
+],
+[
+"odd",
+"not divisible by 2",
+"বিজোড়",
+"অড"
+],
+[
+"integer",
+"a whole number: ..., −2, −1, 0, 1, 2, ...",
+"পূর্ণসংখ্যা",
+"ইন্টিজার"
+]
 ]
 },
 {
@@ -1592,6 +3263,30 @@ window.GRE_DATA = {
 ],
 "ans": [
 3
+],
+"topic": "Data Analysis",
+"sub": "Probability with selections",
+"concept": "Count good groups step by step: choose couples, then one person from each.",
+"why": [
+"1/7 is too small.",
+"2/7 is too small.",
+"3/7 is the chance that a couple IS included.",
+"Correct: 32/56 = 4/7.",
+"6/7 is too big."
+],
+"words": [
+[
+"probability",
+"how likely an event is, from 0 to 1",
+"সম্ভাবনা",
+"প্রোবাবিলিটি"
+],
+[
+"combination",
+"a selection where order does not matter",
+"সমাবেশ",
+"কম্বিনেশন"
+]
 ]
 },
 {
@@ -1621,6 +3316,28 @@ window.GRE_DATA = {
 4,
 5,
 8
+],
+"topic": "Arithmetic",
+"sub": "Units digits of squares",
+"concept": "Squares end in 0, 1, 4, 5, 6 or 9.",
+"why": [
+"Correct: 10².",
+"No square ends in 2.",
+"No square ends in 3.",
+"Correct: 2².",
+"Correct: 5².",
+"Correct: 4².",
+"No square ends in 7.",
+"No square ends in 8.",
+"Correct: 3²."
+],
+"words": [
+[
+"units digit",
+"the last digit of a number",
+"একক অঙ্ক",
+"ইউনিটস ডিজিট"
+]
 ]
 },
 {
@@ -1644,6 +3361,31 @@ window.GRE_DATA = {
 "ans": [
 2,
 3
+],
+"topic": "Algebra",
+"sub": "Quadratic inequalities",
+"concept": "(x − 1)(x − 5) < 0 only between the roots.",
+"why": [
+"f(0) = 5 > 0.",
+"f(1) = 0, not less than 0.",
+"Correct: f(2) = −3.",
+"Correct: f(4) = −3.",
+"f(5) = 0.",
+"f(6) = 5."
+],
+"words": [
+[
+"inequality",
+"a statement using <, >, ≤ or ≥",
+"অসমতা",
+"ইনইকুয়ালিটি"
+],
+[
+"function",
+"a rule that gives one output for each input",
+"ফাংশন, অপেক্ষক",
+"ফাংশন"
+]
 ]
 },
 {
@@ -1669,6 +3411,31 @@ window.GRE_DATA = {
 2,
 3,
 5
+],
+"topic": "Arithmetic",
+"sub": "Negative and fractional exponents",
+"concept": "a⁻ⁿ = 1/aⁿ; a^(m/n) = (ⁿ√a)ᵐ.",
+"why": [
+"Correct: 1/4.",
+"4^(−1/2) = 1/2.",
+"Correct: 1/4.",
+"Correct: 1/4.",
+"25/1000 = 1/40.",
+"Correct: 1/(∛8)² = 1/4."
+],
+"words": [
+[
+"exponent",
+"the small raised number showing repeated multiplication",
+"ঘাত, সূচক",
+"এক্সপোনেন্ট"
+],
+[
+"fraction",
+"a part of a whole, written a/b",
+"ভগ্নাংশ",
+"ফ্র্যাকশন"
+]
 ]
 },
 {
@@ -1693,6 +3460,31 @@ window.GRE_DATA = {
 1,
 2,
 3
+],
+"topic": "Data Analysis",
+"sub": "Median and mean together",
+"concept": "Push the other values to their extremes to find the max or min.",
+"why": [
+"11 is below the median 12, impossible for the largest.",
+"Correct: 7, 7, 12, 12, 12.",
+"Correct: e.g. 1, 7, 12, 12, 18.",
+"Correct: 1, 1, 12, 12, 24.",
+"25 would need a sum over 50.",
+"30 is far too big."
+],
+"words": [
+[
+"median",
+"the middle value after sorting",
+"মধ্যমা",
+"মিডিয়ান"
+],
+[
+"average (arithmetic mean)",
+"the sum of the values divided by how many there are",
+"গড়",
+"অ্যাভারেজ (অ্যারিথমেটিক মিন)"
+]
 ]
 },
 {
@@ -1717,6 +3509,37 @@ window.GRE_DATA = {
 0,
 1,
 2
+],
+"topic": "Algebra",
+"sub": "Perpendicular lines",
+"concept": "Perpendicular slopes multiply to −1: slope −1/2.",
+"why": [
+"Correct: slope −1/2.",
+"Correct: y = −x/2.",
+"Correct: y = −x/2 + 3.5.",
+"Slope 2: parallel, not perpendicular.",
+"Slope −2.",
+"Slope +1/2."
+],
+"words": [
+[
+"perpendicular",
+"meeting at a right angle (90°)",
+"লম্ব",
+"পারপেন্ডিকুলার"
+],
+[
+"parallel",
+"never meeting; same slope",
+"সমান্তরাল",
+"প্যারালাল"
+],
+[
+"slope",
+"steepness of a line: rise ÷ run",
+"ঢাল",
+"স্লোপ"
+]
 ]
 },
 {
@@ -1742,6 +3565,32 @@ window.GRE_DATA = {
 1,
 3,
 6
+],
+"topic": "Arithmetic",
+"sub": "Prime numbers",
+"concept": "Test divisibility by 2, 3, 5, 7 (up to √n).",
+"why": [
+"51 = 3 × 17.",
+"Correct.",
+"57 = 3 × 19.",
+"Correct.",
+"87 = 3 × 29.",
+"91 = 7 × 13.",
+"Correct."
+],
+"words": [
+[
+"prime",
+"a number greater than 1 with exactly two divisors, 1 and itself",
+"মৌলিক সংখ্যা",
+"প্রাইম"
+],
+[
+"divisor",
+"a number that divides another exactly (same as factor)",
+"উৎপাদক, ভাজক",
+"ডিভাইজার"
+]
 ]
 },
 {
@@ -1767,6 +3616,31 @@ window.GRE_DATA = {
 2,
 3,
 4
+],
+"topic": "Algebra",
+"sub": "Absolute value cases",
+"concept": "List |x|, |y| pairs, then choose signs.",
+"why": [
+"Correct: 2 × (−2).",
+"No pair gives ±2.",
+"Correct: 0 × 4.",
+"Correct: 1 × 3.",
+"Correct: 2 × 2.",
+"No pair gives 6."
+],
+"words": [
+[
+"absolute value",
+"the distance of a number from 0, always ≥ 0",
+"পরম মান",
+"অ্যাবসলিউট ভ্যালু"
+],
+[
+"integer",
+"a whole number: ..., −2, −1, 0, 1, 2, ...",
+"পূর্ণসংখ্যা",
+"ইন্টিজার"
+]
 ]
 },
 {
@@ -1792,6 +3666,31 @@ window.GRE_DATA = {
 2,
 3,
 5
+],
+"topic": "Arithmetic",
+"sub": "GCD and LCM",
+"concept": "GCD × LCM = product of the two numbers.",
+"why": [
+"Correct: pair (6, 72).",
+"12 and 36 have GCD 12.",
+"Correct: pair (18, 24).",
+"Correct: pair (18, 24).",
+"36 would pair with 12 (GCD 12).",
+"Correct: pair (6, 72)."
+],
+"words": [
+[
+"greatest common divisor",
+"the largest number dividing both numbers",
+"গরিষ্ঠ সাধারণ গুণনীয়ক (গসাগু)",
+"গ্রেটেস্ট কমন ডিভাইজার"
+],
+[
+"least common multiple",
+"the smallest number both numbers divide",
+"লঘিষ্ঠ সাধারণ গুণিতক (লসাগু)",
+"লিস্ট কমন মাল্টিপল"
+]
 ]
 },
 {
@@ -1805,7 +3704,12 @@ window.GRE_DATA = {
 "ansText": "1",
 "kind": "ne",
 "val": 1.0,
-"unit": ""
+"unit": "",
+"topic": "Algebra",
+"sub": "Systems of equations",
+"concept": "Subtract the equations to get x − y directly.",
+"traps": "Trap: 5 (that is x + y).",
+"words": []
 },
 {
 "id": "Q090",
@@ -1818,7 +3722,19 @@ window.GRE_DATA = {
 "ansText": "200",
 "kind": "ne",
 "val": 200.0,
-"unit": ""
+"unit": "",
+"topic": "Arithmetic",
+"sub": "Successive percents",
+"concept": "×1.3 then ×0.7 = ×0.91.",
+"traps": "Trap: 182 (assuming +30% and −30% cancel).",
+"words": [
+[
+"percent",
+"out of 100",
+"শতাংশ",
+"পারসেন্ট"
+]
+]
 },
 {
 "id": "Q091",
@@ -1831,7 +3747,19 @@ window.GRE_DATA = {
 "ansText": "648",
 "kind": "ne",
 "val": 648.0,
-"unit": ""
+"unit": "",
+"topic": "Data Analysis",
+"sub": "Counting",
+"concept": "Fill the most restricted place first (first digit cannot be 0).",
+"traps": "Traps: 720 (allows a leading 0), 504.",
+"words": [
+[
+"integer",
+"a whole number: ..., −2, −1, 0, 1, 2, ...",
+"পূর্ণসংখ্যা",
+"ইন্টিজার"
+]
+]
 },
 {
 "id": "Q092",
@@ -1844,7 +3772,19 @@ window.GRE_DATA = {
 "ansText": "152",
 "kind": "ne",
 "val": 152.0,
-"unit": ""
+"unit": "",
+"topic": "Data Analysis",
+"sub": "Mean",
+"concept": "Sum = mean × count; removed sum = 800 − 648.",
+"traps": "Trap: 160 (2 × 80).",
+"words": [
+[
+"average (arithmetic mean)",
+"the sum of the values divided by how many there are",
+"গড়",
+"অ্যাভারেজ (অ্যারিথমেটিক মিন)"
+]
+]
 },
 {
 "id": "Q093",
@@ -1857,7 +3797,31 @@ window.GRE_DATA = {
 "ansText": "15",
 "kind": "ne",
 "val": 15.0,
-"unit": ""
+"unit": "",
+"topic": "Geometry",
+"sub": "Triangle area on a grid",
+"concept": "Use the side on an axis as the base.",
+"traps": "Trap: 30 (forgetting ½).",
+"words": [
+[
+"area",
+"the space inside a flat shape",
+"ক্ষেত্রফল",
+"এরিয়া"
+],
+[
+"vertex",
+"a corner point of a shape or graph",
+"শীর্ষবিন্দু",
+"ভার্টেক্স"
+],
+[
+"coordinate plane",
+"the xy-plane with x- and y-axes",
+"স্থানাঙ্ক তল",
+"কোঅর্ডিনেট প্লেন"
+]
+]
 },
 {
 "id": "Q094",
@@ -1870,7 +3834,25 @@ window.GRE_DATA = {
 "ansText": "1/3 (or 10/30)",
 "kind": "frac",
 "val": 0.3333333333333333,
-"unit": ""
+"unit": "",
+"topic": "Data Analysis",
+"sub": "Probability",
+"concept": "Count primes up to 30 (1 is not prime).",
+"traps": "Trap: 11/30 (counting 1).",
+"words": [
+[
+"probability",
+"how likely an event is, from 0 to 1",
+"সম্ভাবনা",
+"প্রোবাবিলিটি"
+],
+[
+"prime",
+"a number greater than 1 with exactly two divisors, 1 and itself",
+"মৌলিক সংখ্যা",
+"প্রাইম"
+]
+]
 },
 {
 "id": "Q095",
@@ -1883,7 +3865,19 @@ window.GRE_DATA = {
 "ansText": "8",
 "kind": "ne",
 "val": 8.0,
-"unit": ""
+"unit": "",
+"topic": "Arithmetic",
+"sub": "Ratios in mixtures",
+"concept": "Find the actual amounts first; the other part stays fixed.",
+"traps": "Trap: 4 or 16 (using the ratio numbers directly).",
+"words": [
+[
+"ratio",
+"a comparison of two amounts, a : b",
+"অনুপাত",
+"রেশিও"
+]
+]
 },
 {
 "id": "Q096",
@@ -1901,6 +3895,30 @@ window.GRE_DATA = {
 2.5,
 2.3,
 2.28
+],
+"topic": "Data Analysis",
+"sub": "Normal distribution",
+"concept": "68% within 1 SD, 95% within 2 SD, 99.7% within 3 SD.",
+"traps": "Trap: 5 (both tails instead of one).",
+"words": [
+[
+"normal distribution",
+"a symmetric bell-shaped spread of data",
+"স্বাভাবিক বণ্টন",
+"নরমাল ডিস্ট্রিবিউশন"
+],
+[
+"standard deviation",
+"a measure of how spread out the values are",
+"আদর্শ বিচ্যুতি",
+"স্ট্যান্ডার্ড ডিভিয়েশন"
+],
+[
+"percent",
+"out of 100",
+"শতাংশ",
+"পারসেন্ট"
+]
 ]
 },
 {
@@ -1923,6 +3941,24 @@ window.GRE_DATA = {
 ],
 "ans": [
 0
+],
+"topic": "Data Analysis",
+"sub": "Tables: percent of total",
+"concept": "Check the base of the percent (of all, of women, of science).",
+"why": [
+"Correct: 60/400.",
+"25% is not a valid share here.",
+"31.6% is the share of women.",
+"40% is the share of science students.",
+"60 is the count, not a percent."
+],
+"words": [
+[
+"percent",
+"out of 100",
+"শতাংশ",
+"পারসেন্ট"
+]
 ]
 },
 {
@@ -1937,7 +3973,19 @@ window.GRE_DATA = {
 "group": "D2",
 "kind": "frac",
 "val": 1.6,
-"unit": ""
+"unit": "",
+"topic": "Data Analysis",
+"sub": "Tables: ratios",
+"concept": "Keep the order asked: men to women.",
+"traps": "Trap: 5/8 (women to men).",
+"words": [
+[
+"ratio",
+"a comparison of two amounts, a : b",
+"অনুপাত",
+"রেশিও"
+]
+]
 },
 {
 "id": "Q099",
@@ -1958,6 +4006,22 @@ window.GRE_DATA = {
 "ans": [
 0,
 1
+],
+"topic": "Data Analysis",
+"sub": "Tables: true statements",
+"concept": "Check each statement separately with the numbers.",
+"why": [
+"Correct: 210/400 = 52.5%.",
+"Correct: arts 66.7% women.",
+"Business 130 < science 150."
+],
+"words": [
+[
+"percent",
+"out of 100",
+"শতাংশ",
+"পারসেন্ট"
+]
 ]
 },
 {
@@ -1980,6 +4044,24 @@ window.GRE_DATA = {
 ],
 "ans": [
 2
+],
+"topic": "Data Analysis",
+"sub": "Tables: what-if changes",
+"concept": "Apply each percent to its own group, then add.",
+"why": [
+"141 misses some movers.",
+"148 is a slip.",
+"Correct: 130 + 12 + 9 = 151.",
+"156 is a slip.",
+"171 counts too many."
+],
+"words": [
+[
+"percent",
+"out of 100",
+"শতাংশ",
+"পারসেন্ট"
+]
 ]
 }
 ],
@@ -2039,7 +4121,9 @@ window.GRE_DATA = {
 "লাকনিক"
 ]
 ]
-]
+],
+"topic": "Text Completion",
+"sub": "1-blank"
 },
 {
 "id": "V002",
@@ -2096,7 +4180,9 @@ window.GRE_DATA = {
 "লেভিটি"
 ]
 ]
-]
+],
+"topic": "Text Completion",
+"sub": "1-blank"
 },
 {
 "id": "V003",
@@ -2153,7 +4239,9 @@ window.GRE_DATA = {
 "কনট্রাইভড"
 ]
 ]
-]
+],
+"topic": "Text Completion",
+"sub": "1-blank"
 },
 {
 "id": "V004",
@@ -2210,7 +4298,9 @@ window.GRE_DATA = {
 "ইনোভেইটিভ"
 ]
 ]
-]
+],
+"topic": "Text Completion",
+"sub": "1-blank"
 },
 {
 "id": "V005",
@@ -2267,7 +4357,9 @@ window.GRE_DATA = {
 "গ্যারুলাস"
 ]
 ]
-]
+],
+"topic": "Text Completion",
+"sub": "1-blank"
 },
 {
 "id": "V006",
@@ -2324,7 +4416,9 @@ window.GRE_DATA = {
 "জুডিশাস"
 ]
 ]
-]
+],
+"topic": "Text Completion",
+"sub": "1-blank"
 },
 {
 "id": "V007",
@@ -2381,7 +4475,9 @@ window.GRE_DATA = {
 "সেলিব্রেইটেড"
 ]
 ]
-]
+],
+"topic": "Text Completion",
+"sub": "1-blank"
 },
 {
 "id": "V008",
@@ -2438,7 +4534,9 @@ window.GRE_DATA = {
 "ট্যাক্ট"
 ]
 ]
-]
+],
+"topic": "Text Completion",
+"sub": "1-blank"
 },
 {
 "id": "V009",
@@ -2495,7 +4593,9 @@ window.GRE_DATA = {
 "ফান্ডেড"
 ]
 ]
-]
+],
+"topic": "Text Completion",
+"sub": "1-blank"
 },
 {
 "id": "V010",
@@ -2552,7 +4652,9 @@ window.GRE_DATA = {
 "প্রোট্র্যাক্টেড"
 ]
 ]
-]
+],
+"topic": "Text Completion",
+"sub": "1-blank"
 },
 {
 "id": "V011",
@@ -2621,7 +4723,9 @@ window.GRE_DATA = {
 "ইনডিফারেন্ট"
 ]
 ]
-]
+],
+"topic": "Text Completion",
+"sub": "2-blank"
 },
 {
 "id": "V012",
@@ -2690,7 +4794,9 @@ window.GRE_DATA = {
 "মিটিগেইটেড"
 ]
 ]
-]
+],
+"topic": "Text Completion",
+"sub": "2-blank"
 },
 {
 "id": "V013",
@@ -2759,7 +4865,9 @@ window.GRE_DATA = {
 "অ্যাট্রিশন"
 ]
 ]
-]
+],
+"topic": "Text Completion",
+"sub": "2-blank"
 },
 {
 "id": "V014",
@@ -2828,7 +4936,9 @@ window.GRE_DATA = {
 "স্পিউরিয়াস"
 ]
 ]
-]
+],
+"topic": "Text Completion",
+"sub": "2-blank"
 },
 {
 "id": "V015",
@@ -2897,7 +5007,9 @@ window.GRE_DATA = {
 "কনট্রিশন"
 ]
 ]
-]
+],
+"topic": "Text Completion",
+"sub": "2-blank"
 },
 {
 "id": "V016",
@@ -2966,7 +5078,9 @@ window.GRE_DATA = {
 "ইকোনমিক্যাল"
 ]
 ]
-]
+],
+"topic": "Text Completion",
+"sub": "2-blank"
 },
 {
 "id": "V017",
@@ -3035,7 +5149,9 @@ window.GRE_DATA = {
 "কস্টলি"
 ]
 ]
-]
+],
+"topic": "Text Completion",
+"sub": "2-blank"
 },
 {
 "id": "V018",
@@ -3104,7 +5220,9 @@ window.GRE_DATA = {
 "বিলাইড"
 ]
 ]
-]
+],
+"topic": "Text Completion",
+"sub": "2-blank"
 },
 {
 "id": "V019",
@@ -3173,7 +5291,9 @@ window.GRE_DATA = {
 "ফ্লেক্সিবিলিটি"
 ]
 ]
-]
+],
+"topic": "Text Completion",
+"sub": "2-blank"
 },
 {
 "id": "V020",
@@ -3242,7 +5362,9 @@ window.GRE_DATA = {
 "স্পোর‍্যাডিক"
 ]
 ]
-]
+],
+"topic": "Text Completion",
+"sub": "2-blank"
 },
 {
 "id": "V021",
@@ -3337,7 +5459,9 @@ window.GRE_DATA = {
 "রিফিউটেড"
 ]
 ]
-]
+],
+"topic": "Text Completion",
+"sub": "3-blank"
 },
 {
 "id": "V022",
@@ -3432,7 +5556,9 @@ window.GRE_DATA = {
 "সাইডস্টেপড"
 ]
 ]
-]
+],
+"topic": "Text Completion",
+"sub": "3-blank"
 },
 {
 "id": "V023",
@@ -3527,7 +5653,9 @@ window.GRE_DATA = {
 "ভেনিয়ার"
 ]
 ]
-]
+],
+"topic": "Text Completion",
+"sub": "3-blank"
 },
 {
 "id": "V024",
@@ -3622,7 +5750,9 @@ window.GRE_DATA = {
 "কম্পারাবল"
 ]
 ]
-]
+],
+"topic": "Text Completion",
+"sub": "3-blank"
 },
 {
 "id": "V025",
@@ -3717,7 +5847,9 @@ window.GRE_DATA = {
 "কনফিডেন্ট"
 ]
 ]
-]
+],
+"topic": "Text Completion",
+"sub": "3-blank"
 },
 {
 "id": "V026",
@@ -3812,7 +5944,9 @@ window.GRE_DATA = {
 "ব্যালান্সড"
 ]
 ]
-]
+],
+"topic": "Text Completion",
+"sub": "3-blank"
 },
 {
 "id": "V027",
@@ -3907,7 +6041,9 @@ window.GRE_DATA = {
 "রিলাকট্যান্টলি"
 ]
 ]
-]
+],
+"topic": "Text Completion",
+"sub": "3-blank"
 },
 {
 "id": "V028",
@@ -4002,7 +6138,9 @@ window.GRE_DATA = {
 "কেইঅটিক"
 ]
 ]
-]
+],
+"topic": "Text Completion",
+"sub": "3-blank"
 },
 {
 "id": "V029",
@@ -4097,7 +6235,9 @@ window.GRE_DATA = {
 "ব্রিফ"
 ]
 ]
-]
+],
+"topic": "Text Completion",
+"sub": "3-blank"
 },
 {
 "id": "V030",
@@ -4192,7 +6332,9 @@ window.GRE_DATA = {
 "ফরগটেন"
 ]
 ]
-]
+],
+"topic": "Text Completion",
+"sub": "3-blank"
 },
 {
 "id": "V031",
@@ -4255,7 +6397,9 @@ window.GRE_DATA = {
 "মনটোনাস"
 ]
 ]
-]
+],
+"topic": "Sentence Equivalence",
+"sub": "Pairs of synonyms"
 },
 {
 "id": "V032",
@@ -4318,7 +6462,9 @@ window.GRE_DATA = {
 "ইল-গটেন"
 ]
 ]
-]
+],
+"topic": "Sentence Equivalence",
+"sub": "Pairs of synonyms"
 },
 {
 "id": "V033",
@@ -4381,7 +6527,9 @@ window.GRE_DATA = {
 "ট্রুথফুল"
 ]
 ]
-]
+],
+"topic": "Sentence Equivalence",
+"sub": "Pairs of synonyms"
 },
 {
 "id": "V034",
@@ -4444,7 +6592,9 @@ window.GRE_DATA = {
 "আনমুভড"
 ]
 ]
-]
+],
+"topic": "Sentence Equivalence",
+"sub": "Pairs of synonyms"
 },
 {
 "id": "V035",
@@ -4507,7 +6657,9 @@ window.GRE_DATA = {
 "ডাউট"
 ]
 ]
-]
+],
+"topic": "Sentence Equivalence",
+"sub": "Pairs of synonyms"
 },
 {
 "id": "V036",
@@ -4570,7 +6722,9 @@ window.GRE_DATA = {
 "ক্যাভালিয়ার"
 ]
 ]
-]
+],
+"topic": "Sentence Equivalence",
+"sub": "Pairs of synonyms"
 },
 {
 "id": "V037",
@@ -4633,7 +6787,9 @@ window.GRE_DATA = {
 "সেলিব্রেইটেড"
 ]
 ]
-]
+],
+"topic": "Sentence Equivalence",
+"sub": "Pairs of synonyms"
 },
 {
 "id": "V038",
@@ -4696,7 +6852,9 @@ window.GRE_DATA = {
 "অ্যাগ্রাভেইটেড"
 ]
 ]
-]
+],
+"topic": "Sentence Equivalence",
+"sub": "Pairs of synonyms"
 },
 {
 "id": "V039",
@@ -4759,7 +6917,9 @@ window.GRE_DATA = {
 "সাকসিংক্ট"
 ]
 ]
-]
+],
+"topic": "Sentence Equivalence",
+"sub": "Pairs of synonyms"
 },
 {
 "id": "V040",
@@ -4822,7 +6982,9 @@ window.GRE_DATA = {
 "ইমপারটারবাবল"
 ]
 ]
-]
+],
+"topic": "Sentence Equivalence",
+"sub": "Pairs of synonyms"
 },
 {
 "id": "V041",
@@ -4885,7 +7047,9 @@ window.GRE_DATA = {
 "আনটেস্টেড"
 ]
 ]
-]
+],
+"topic": "Sentence Equivalence",
+"sub": "Pairs of synonyms"
 },
 {
 "id": "V042",
@@ -4948,7 +7112,9 @@ window.GRE_DATA = {
 "ডিসেপটিভ"
 ]
 ]
-]
+],
+"topic": "Sentence Equivalence",
+"sub": "Pairs of synonyms"
 },
 {
 "id": "V043",
@@ -5011,7 +7177,9 @@ window.GRE_DATA = {
 "মরডেন্ট"
 ]
 ]
-]
+],
+"topic": "Sentence Equivalence",
+"sub": "Pairs of synonyms"
 },
 {
 "id": "V044",
@@ -5074,7 +7242,9 @@ window.GRE_DATA = {
 "ফ্লিমজি"
 ]
 ]
-]
+],
+"topic": "Sentence Equivalence",
+"sub": "Pairs of synonyms"
 },
 {
 "id": "V045",
@@ -5137,7 +7307,9 @@ window.GRE_DATA = {
 "ডগম্যাটিক"
 ]
 ]
-]
+],
+"topic": "Sentence Equivalence",
+"sub": "Pairs of synonyms"
 },
 {
 "id": "V046",
@@ -5200,7 +7372,9 @@ window.GRE_DATA = {
 "কারসরি"
 ]
 ]
-]
+],
+"topic": "Sentence Equivalence",
+"sub": "Pairs of synonyms"
 },
 {
 "id": "V047",
@@ -5263,7 +7437,9 @@ window.GRE_DATA = {
 "প্রেশেন্ট"
 ]
 ]
-]
+],
+"topic": "Sentence Equivalence",
+"sub": "Pairs of synonyms"
 },
 {
 "id": "V048",
@@ -5326,7 +7502,9 @@ window.GRE_DATA = {
 "ল্যাবিরিনথিন"
 ]
 ]
-]
+],
+"topic": "Sentence Equivalence",
+"sub": "Pairs of synonyms"
 },
 {
 "id": "V049",
@@ -5389,7 +7567,9 @@ window.GRE_DATA = {
 "অ্যারোগেন্ট"
 ]
 ]
-]
+],
+"topic": "Sentence Equivalence",
+"sub": "Pairs of synonyms"
 },
 {
 "id": "V050",
@@ -5452,7 +7632,9 @@ window.GRE_DATA = {
 "কেয়ারফুল"
 ]
 ]
-]
+],
+"topic": "Sentence Equivalence",
+"sub": "Pairs of synonyms"
 },
 {
 "id": "V051",
@@ -5515,7 +7697,9 @@ window.GRE_DATA = {
 "সালিড"
 ]
 ]
-]
+],
+"topic": "Sentence Equivalence",
+"sub": "Pairs of synonyms"
 },
 {
 "id": "V052",
@@ -5578,7 +7762,9 @@ window.GRE_DATA = {
 "গ্র্যান্ডিলোকোয়েন্ট"
 ]
 ]
-]
+],
+"topic": "Sentence Equivalence",
+"sub": "Pairs of synonyms"
 },
 {
 "id": "V053",
@@ -5641,7 +7827,9 @@ window.GRE_DATA = {
 "স্কেয়ার্স"
 ]
 ]
-]
+],
+"topic": "Sentence Equivalence",
+"sub": "Pairs of synonyms"
 },
 {
 "id": "V054",
@@ -5704,7 +7892,9 @@ window.GRE_DATA = {
 "আইসোলেইটেড"
 ]
 ]
-]
+],
+"topic": "Sentence Equivalence",
+"sub": "Pairs of synonyms"
 },
 {
 "id": "V055",
@@ -5767,7 +7957,9 @@ window.GRE_DATA = {
 "রিগোরাস"
 ]
 ]
-]
+],
+"topic": "Sentence Equivalence",
+"sub": "Pairs of synonyms"
 },
 {
 "id": "V056",
@@ -5789,7 +7981,9 @@ window.GRE_DATA = {
 "ans": [
 0
 ],
-"ansText": "A. describe an experiment and caution against a loose use of the concept it inspired"
+"ansText": "A. describe an experiment and caution against a loose use of the concept it inspired",
+"topic": "Reading Comprehension",
+"sub": "Multiple choice"
 },
 {
 "id": "V057",
@@ -5811,7 +8005,9 @@ window.GRE_DATA = {
 "ans": [
 4
 ],
-"ansText": "E. have little effect on the community's diversity"
+"ansText": "E. have little effect on the community's diversity",
+"topic": "Reading Comprehension",
+"sub": "Multiple choice"
 },
 {
 "id": "V058",
@@ -5833,7 +8029,9 @@ window.GRE_DATA = {
 "ans": [
 2
 ],
-"ansText": "C. illustrate a way in which the concept of a keystone species has been misapplied"
+"ansText": "C. illustrate a way in which the concept of a keystone species has been misapplied",
+"topic": "Reading Comprehension",
+"sub": "Multiple choice"
 },
 {
 "id": "V059",
@@ -5854,7 +8052,9 @@ window.GRE_DATA = {
 0,
 2
 ],
-"ansText": "A. Mussels became more widespread., C. Some species of algae were crowded out."
+"ansText": "A. Mussels became more widespread., C. Some species of algae were crowded out.",
+"topic": "Reading Comprehension",
+"sub": "Select all that apply"
 },
 {
 "id": "V060",
@@ -5876,7 +8076,9 @@ window.GRE_DATA = {
 "ans": [
 3
 ],
-"ansText": "D. qualified skepticism"
+"ansText": "D. qualified skepticism",
+"topic": "Reading Comprehension",
+"sub": "Multiple choice"
 },
 {
 "id": "V061",
@@ -5898,7 +8100,9 @@ window.GRE_DATA = {
 "ans": [
 2
 ],
-"ansText": "C. provide evidence that the Impressionists found a market for their work"
+"ansText": "C. provide evidence that the Impressionists found a market for their work",
+"topic": "Reading Comprehension",
+"sub": "Multiple choice"
 },
 {
 "id": "V062",
@@ -5919,7 +8123,9 @@ window.GRE_DATA = {
 0,
 2
 ],
-"ansText": "A. It appeals to modern viewers' sense of their own good judgment., C. It contains some truth."
+"ansText": "A. It appeals to modern viewers' sense of their own good judgment., C. It contains some truth.",
+"topic": "Reading Comprehension",
+"sub": "Select all that apply"
 },
 {
 "id": "V063",
@@ -5941,7 +8147,9 @@ window.GRE_DATA = {
 "ans": [
 4
 ],
-"ansText": "E. gratifies"
+"ansText": "E. gratifies",
+"topic": "Reading Comprehension",
+"sub": "Multiple choice"
 },
 {
 "id": "V064",
@@ -5963,7 +8171,9 @@ window.GRE_DATA = {
 "ans": [
 1
 ],
-"ansText": "B. address a possible objection about how widely the effect applies"
+"ansText": "B. address a possible objection about how widely the effect applies",
+"topic": "Reading Comprehension",
+"sub": "Multiple choice"
 },
 {
 "id": "V065",
@@ -5985,7 +8195,9 @@ window.GRE_DATA = {
 "ans": [
 0
 ],
-"ansText": "A. anchoring can operate without people being aware of it"
+"ansText": "A. anchoring can operate without people being aware of it",
+"topic": "Reading Comprehension",
+"sub": "Multiple choice"
 },
 {
 "id": "V066",
@@ -6007,7 +8219,9 @@ window.GRE_DATA = {
 "ans": [
 0
 ],
-"ansText": "A. Experts trained to recognize anchors produce estimates that are not affected by arbitrary numbers."
+"ansText": "A. Experts trained to recognize anchors produce estimates that are not affected by arbitrary numbers.",
+"topic": "Reading Comprehension",
+"sub": "Multiple choice"
 },
 {
 "id": "V067",
@@ -6029,7 +8243,9 @@ window.GRE_DATA = {
 "ans": [
 2
 ],
-"ansText": "C. intrinsically brighter than one that fades quickly"
+"ansText": "C. intrinsically brighter than one that fades quickly",
+"topic": "Reading Comprehension",
+"sub": "Multiple choice"
 },
 {
 "id": "V068",
@@ -6051,7 +8267,9 @@ window.GRE_DATA = {
 "ans": [
 2
 ],
-"ansText": "C. corrected supernovae far away have the same intrinsic properties as corrected supernovae nearby"
+"ansText": "C. corrected supernovae far away have the same intrinsic properties as corrected supernovae nearby",
+"topic": "Reading Comprehension",
+"sub": "Multiple choice"
 },
 {
 "id": "V069",
@@ -6072,7 +8290,9 @@ window.GRE_DATA = {
 1,
 2
 ],
-"ansText": "B. Systematic differences, over cosmic time, in the stars that explode, C. Differences in host-galaxy properties that are related to supernova brightness"
+"ansText": "B. Systematic differences, over cosmic time, in the stars that explode, C. Differences in host-galaxy properties that are related to supernova brightness",
+"topic": "Reading Comprehension",
+"sub": "Select all that apply"
 },
 {
 "id": "V070",
@@ -6094,7 +8314,9 @@ window.GRE_DATA = {
 "ans": [
 1
 ],
-"ansText": "B. neutral, presenting the question as unresolved"
+"ansText": "B. neutral, presenting the question as unresolved",
+"topic": "Reading Comprehension",
+"sub": "Multiple choice"
 },
 {
 "id": "V071",
@@ -6116,7 +8338,9 @@ window.GRE_DATA = {
 "ans": [
 3
 ],
-"ansText": "D. describe a puzzle and a partial explanation for it"
+"ansText": "D. describe a puzzle and a partial explanation for it",
+"topic": "Reading Comprehension",
+"sub": "Multiple choice"
 },
 {
 "id": "V072",
@@ -6131,7 +8355,9 @@ window.GRE_DATA = {
 "ans": [
 4
 ],
-"ansText": "Sentence 5: “Because the sun moves across the sky during the day, a compass based on it would be useless without a clock, and monarchs have one: butterflies whose daily rhythm is shifted by keeping them under artificial light fly in the wrong direction when released.”"
+"ansText": "Sentence 5: “Because the sun moves across the sky during the day, a compass based on it would be useless without a clock, and monarchs have one: butterflies whose daily rhythm is shifted by keeping them under artificial light fly in the wrong direction when released.”",
+"topic": "Reading Comprehension",
+"sub": "Select in passage"
 },
 {
 "id": "V073",
@@ -6153,7 +8379,9 @@ window.GRE_DATA = {
 "ans": [
 1
 ],
-"ansText": "B. misjudge the position of the sun and fly in the wrong direction"
+"ansText": "B. misjudge the position of the sun and fly in the wrong direction",
+"topic": "Reading Comprehension",
+"sub": "Multiple choice"
 },
 {
 "id": "V074",
@@ -6175,7 +8403,9 @@ window.GRE_DATA = {
 "ans": [
 4
 ],
-"ansText": "E. indicate that the explanation given in the second paragraph is incomplete"
+"ansText": "E. indicate that the explanation given in the second paragraph is incomplete",
+"topic": "Reading Comprehension",
+"sub": "Multiple choice"
 },
 {
 "id": "V075",
@@ -6197,7 +8427,9 @@ window.GRE_DATA = {
 "ans": [
 4
 ],
-"ansText": "E. A common account of the Reformation is partly right but gives technology too much independent power."
+"ansText": "E. A common account of the Reformation is partly right but gives technology too much independent power.",
+"topic": "Reading Comprehension",
+"sub": "Multiple choice"
 },
 {
 "id": "V076",
@@ -6219,7 +8451,9 @@ window.GRE_DATA = {
 "ans": [
 4
 ],
-"ansText": "E. commercial motives, not technology alone, shaped which texts spread"
+"ansText": "E. commercial motives, not technology alone, shaped which texts spread",
+"topic": "Reading Comprehension",
+"sub": "Multiple choice"
 },
 {
 "id": "V077",
@@ -6240,7 +8474,9 @@ window.GRE_DATA = {
 1,
 2
 ],
-"ansText": "B. Opponents of Luther also used the printing press., C. Many people learned of the texts by hearing them read aloud."
+"ansText": "B. Opponents of Luther also used the printing press., C. Many people learned of the texts by hearing them read aloud.",
+"topic": "Reading Comprehension",
+"sub": "Select all that apply"
 },
 {
 "id": "V078",
@@ -6262,7 +8498,9 @@ window.GRE_DATA = {
 "ans": [
 0
 ],
-"ansText": "A. intensified"
+"ansText": "A. intensified",
+"topic": "Reading Comprehension",
+"sub": "Multiple choice"
 },
 {
 "id": "V079",
@@ -6284,7 +8522,9 @@ window.GRE_DATA = {
 "ans": [
 1
 ],
-"ansText": "B. a common way of describing translation rests on a questionable assumption"
+"ansText": "B. a common way of describing translation rests on a questionable assumption",
+"topic": "Reading Comprehension",
+"sub": "Multiple choice"
 },
 {
 "id": "V080",
@@ -6306,7 +8546,9 @@ window.GRE_DATA = {
 "ans": [
 2
 ],
-"ansText": "C. The sound and rhythm of words can be part of a text's meaning."
+"ansText": "C. The sound and rhythm of words can be part of a text's meaning.",
+"topic": "Reading Comprehension",
+"sub": "Multiple choice"
 },
 {
 "id": "V081",
@@ -6328,7 +8570,9 @@ window.GRE_DATA = {
 "ans": [
 2
 ],
-"ansText": "C. trace how a theory gained acceptance and offer a view on how that history should be interpreted"
+"ansText": "C. trace how a theory gained acceptance and offer a view on how that history should be interpreted",
+"topic": "Reading Comprehension",
+"sub": "Multiple choice"
 },
 {
 "id": "V082",
@@ -6350,7 +8594,9 @@ window.GRE_DATA = {
 "ans": [
 0
 ],
-"ansText": "A. no one could explain what force could move the continents"
+"ansText": "A. no one could explain what force could move the continents",
+"topic": "Reading Comprehension",
+"sub": "Multiple choice"
 },
 {
 "id": "V083",
@@ -6365,7 +8611,9 @@ window.GRE_DATA = {
 "ans": [
 7
 ],
-"ansText": "Sentence 8: “The ocean floor was not a barrier the continents plowed through; it was itself moving.”"
+"ansText": "Sentence 8: “The ocean floor was not a barrier the continents plowed through; it was itself moving.”",
+"topic": "Reading Comprehension",
+"sub": "Select in passage"
 },
 {
 "id": "V084",
@@ -6387,7 +8635,9 @@ window.GRE_DATA = {
 "ans": [
 2
 ],
-"ansText": "C. sympathetic understanding"
+"ansText": "C. sympathetic understanding",
+"topic": "Reading Comprehension",
+"sub": "Multiple choice"
 },
 {
 "id": "V085",
@@ -6409,7 +8659,9 @@ window.GRE_DATA = {
 "ans": [
 1
 ],
-"ansText": "B. a rebound effect large enough to increase total consumption"
+"ansText": "B. a rebound effect large enough to increase total consumption",
+"topic": "Reading Comprehension",
+"sub": "Multiple choice"
 },
 {
 "id": "V086",
@@ -6431,7 +8683,9 @@ window.GRE_DATA = {
 "ans": [
 3
 ],
-"ansText": "D. illustrate a case in which the rebound effect is small"
+"ansText": "D. illustrate a case in which the rebound effect is small",
+"topic": "Reading Comprehension",
+"sub": "Multiple choice"
 },
 {
 "id": "V087",
@@ -6452,7 +8706,9 @@ window.GRE_DATA = {
 0,
 2
 ],
-"ansText": "A. Improvements in efficiency do not always reduce total consumption of a resource., C. The size of the rebound effect may depend on the sector of the economy."
+"ansText": "A. Improvements in efficiency do not always reduce total consumption of a resource., C. The size of the rebound effect may depend on the sector of the economy.",
+"topic": "Reading Comprehension",
+"sub": "Select all that apply"
 },
 {
 "id": "V088",
@@ -6474,7 +8730,9 @@ window.GRE_DATA = {
 "ans": [
 0
 ],
-"ansText": "A. overstated"
+"ansText": "A. overstated",
+"topic": "Reading Comprehension",
+"sub": "Multiple choice"
 },
 {
 "id": "V089",
@@ -6496,7 +8754,9 @@ window.GRE_DATA = {
 "ans": [
 0
 ],
-"ansText": "A. judging a narrator unreliable depends on the reader's own standards"
+"ansText": "A. judging a narrator unreliable depends on the reader's own standards",
+"topic": "Reading Comprehension",
+"sub": "Multiple choice"
 },
 {
 "id": "V090",
@@ -6518,7 +8778,9 @@ window.GRE_DATA = {
 "ans": [
 2
 ],
-"ansText": "C. give an example of evidence in the text that does not depend heavily on readers' beliefs"
+"ansText": "C. give an example of evidence in the text that does not depend heavily on readers' beliefs",
+"topic": "Reading Comprehension",
+"sub": "Multiple choice"
 },
 {
 "id": "V091",
@@ -6540,7 +8802,9 @@ window.GRE_DATA = {
 "ans": [
 3
 ],
-"ansText": "D. During the same year, the city doubled police patrols in the downtown district but not elsewhere."
+"ansText": "D. During the same year, the city doubled police patrols in the downtown district but not elsewhere.",
+"topic": "Critical Reasoning",
+"sub": "Short argument"
 },
 {
 "id": "V092",
@@ -6562,7 +8826,9 @@ window.GRE_DATA = {
 "ans": [
 1
 ],
-"ansText": "B. Before the program began, the students who later used it had grades similar to those of students who did not."
+"ansText": "B. Before the program began, the students who later used it had grades similar to those of students who did not.",
+"topic": "Critical Reasoning",
+"sub": "Short argument"
 },
 {
 "id": "V093",
@@ -6584,7 +8850,9 @@ window.GRE_DATA = {
 "ans": [
 0
 ],
-"ansText": "A. Most of the new cars were electric or highly fuel-efficient models that replaced older, less efficient cars."
+"ansText": "A. Most of the new cars were electric or highly fuel-efficient models that replaced older, less efficient cars.",
+"topic": "Critical Reasoning",
+"sub": "Short argument"
 },
 {
 "id": "V094",
@@ -6606,7 +8874,9 @@ window.GRE_DATA = {
 "ans": [
 3
 ],
-"ansText": "D. Students who are not allowed laptops will take notes by hand rather than take no notes at all."
+"ansText": "D. Students who are not allowed laptops will take notes by hand rather than take no notes at all.",
+"topic": "Critical Reasoning",
+"sub": "Short argument"
 },
 {
 "id": "V095",
@@ -6628,7 +8898,9 @@ window.GRE_DATA = {
 "ans": [
 0
 ],
-"ansText": "A. People who drink green tea every day are also much more likely to exercise regularly and eat a low-fat diet."
+"ansText": "A. People who drink green tea every day are also much more likely to exercise regularly and eat a low-fat diet.",
+"topic": "Critical Reasoning",
+"sub": "Short argument"
 },
 {
 "id": "V096",
@@ -6650,7 +8922,9 @@ window.GRE_DATA = {
 "ans": [
 3
 ],
-"ansText": "D. Some members of the math club are not on the debate team."
+"ansText": "D. Some members of the math club are not on the debate team.",
+"topic": "Critical Reasoning",
+"sub": "Short argument"
 },
 {
 "id": "V097",
@@ -6672,7 +8946,9 @@ window.GRE_DATA = {
 "ans": [
 4
 ],
-"ansText": "E. Hospital X treats most of the region's critically ill patients, while Hospital Y treats mainly routine cases."
+"ansText": "E. Hospital X treats most of the region's critically ill patients, while Hospital Y treats mainly routine cases.",
+"topic": "Critical Reasoning",
+"sub": "Short argument"
 },
 {
 "id": "V098",
@@ -6694,7 +8970,9 @@ window.GRE_DATA = {
 "ans": [
 0
 ],
-"ansText": "A. The first is evidence that appears to count against the economists' claim; the second is a consideration that weakens the force of that evidence."
+"ansText": "A. The first is evidence that appears to count against the economists' claim; the second is a consideration that weakens the force of that evidence.",
+"topic": "Critical Reasoning",
+"sub": "Short argument"
 },
 {
 "id": "V099",
@@ -6716,7 +8994,9 @@ window.GRE_DATA = {
 "ans": [
 0
 ],
-"ansText": "A. Most of the company's heating costs come from heating the offices during working hours, and the heating can be turned off when the offices are closed."
+"ansText": "A. Most of the company's heating costs come from heating the offices during working hours, and the heating can be turned off when the offices are closed.",
+"topic": "Critical Reasoning",
+"sub": "Short argument"
 },
 {
 "id": "V100",
@@ -6738,7 +9018,9 @@ window.GRE_DATA = {
 "ans": [
 3
 ],
-"ansText": "D. It uses a sample that is unlikely to represent the city's population."
+"ansText": "D. It uses a sample that is unlikely to represent the city's population.",
+"topic": "Critical Reasoning",
+"sub": "Short argument"
 }
 ],
 "groups": {

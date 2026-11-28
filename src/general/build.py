@@ -7,6 +7,8 @@ from q_quant import QUANT
 from q_quant2 import QUANT2
 from q_verbal import VERBAL, PASSAGES
 from vocab import V as VOCAB
+from q_quant_learn import L as QLEARN
+from math_vocab import MV
 from pron import P as PRON
 
 _HERE = Path(__file__).resolve().parent
@@ -88,6 +90,23 @@ for i, it in enumerate(VERBAL):
         cols = d["blanks"] if k == "tc" else [d["opts"]]
         d["om"] = [[[w, VOCAB[w][0], VOCAB[w][1], PRON[w]] for w in col] for col in cols]
     verbal.append(d)
+
+# ---- learning layer: Quant topics, concept, why-each-option, traps, math words ----
+for n, d in enumerate(quant, 1):
+    topic, sub, concept, why, traps, words = QLEARN[n]
+    d.update(topic=topic, sub=sub, concept=concept)
+    if why: d["why"] = why
+    if traps: d["traps"] = traps
+    d["words"] = [[w, MV[w][0], MV[w][1], MV[w][2]] for w in words]
+# ---- Verbal topics (question types) ----
+VT = {"tc": "Text Completion", "se": "Sentence Equivalence", "rc": "Reading Comprehension", "rcma": "Reading Comprehension", "sel": "Reading Comprehension"}
+for d in verbal:
+    if d["kind"] == "tc":
+        d["topic"], d["sub"] = "Text Completion", f"{len(d['blanks'])}-blank"
+    elif d.get("group", "").startswith("A"):
+        d["topic"], d["sub"] = "Critical Reasoning", "Short argument"
+    else:
+        d["topic"], d["sub"] = VT[d["kind"]], {"rcma": "Select all that apply", "sel": "Select in passage"}.get(d["kind"], "Multiple choice" if d["kind"] != "se" else "Pairs of synonyms")
 
 for gid_, p in PASSAGES.items():
     groups[gid_] = dict(id=gid_, paras=p["paras"], bn=p["bn"],

@@ -204,3 +204,14 @@ body.exam .box-short { background: #f7f8fa; border-color: #dde2e8; }
 .upd.new { background: #FFFBEA; border-color: #F6C945; }
 .upd.ok { background: #E2F5E6; border-color: #7cc48f; }
 .upd .btn { display: inline-block; text-decoration: none; margin: 8px 6px 4px 0; }
+
+/* learning layer + topic practice */
+.topicline { margin: 14px 0 4px; }
+.concept { background: #EEF4E8; border-left: 4px solid #1F7A4D; padding: 8px 12px; border-radius: 6px; }
+.trap { background: #FDECEC; border-left: 4px solid #b2182b; padding: 8px 12px; border-radius: 6px; }
+table.why td:first-child { white-space: nowrap; }
+.topics { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 16px; margin: 10px 0 20px; }
+.topicbtn { display: grid; grid-template-columns: 1fr auto; gap: 4px 10px; width: 100%; text-align: left; background: #fff; border: 1px solid #C5D3C0; border-radius: 10px; padding: 10px 12px; margin: 6px 0; }
+.topicbtn:hover { border-color: #1F7A4D; background: #F1F6EC; }
+.topicbtn .tbar { grid-column: 1 / -1; height: 6px; background: #E5E9EF; border-radius: 3px; overflow: hidden; }
+.topicbtn .tbar span { display: block; height: 100%; background: #1F7A4D; }

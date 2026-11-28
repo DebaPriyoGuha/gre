@@ -169,6 +169,7 @@ function feedbackHTML(q, a, withVerdict = true) {
     (q.om ? `<h4>Meaning of every option</h4>` + q.om.map((col, b) => `<table class="om">${q.om.length > 1 ? `<caption>Blank (${ROMAN[b]})</caption>` : ""}<tr><th>Option</th><th>Pronunciation</th><th>Meaning (easy English)</th><th>বাংলা অর্থ</th></tr>` +
       col.map((r, i) => { const ok = q.kind === "tc" ? q.ans[b] === i : q.ans.includes(i); return `<tr class="${ok ? "okrow" : ""}"><td><b>${esc(r[0])}</b>${ok ? " ✓" : ""}</td><td class="pron"><button class="say" title="Listen" onclick="speak('${esc(r[0])}')">🔊</button> <span class="bn">${esc(r[3])}</span></td><td>${esc(r[1])}</td><td class="bn">${esc(r[2])}</td></tr>`; }).join("") + `</table>`).join("") : "") +
     (g && g.bn ? `<h4>Passage: বাংলা সারসংক্ষেপ</h4><div class="bn">${g.bn}</div>` : "") +
+    learnHTML(q) +
     `<p class="small">${KINDNAME[q.kind]} · ${DIFF[q.diff]} · ${q.id}</p></div>`;
 }
 
@@ -191,6 +192,23 @@ function qSpeechText(html) {
     .replace(/\s+/g, " ").trim();
 }
 function speakQ() { if (CTX && CTX.q) speak(qSpeechText(CTX.q.q)); }
+
+
+/* learning layer: topic, key concept, why each option, traps, math words */
+function learnHTML(q) {
+  let h = "";
+  if (q.topic) h += `<p class="topicline">📚 Topic: <b>${esc(q.topic)}</b>${q.sub ? " › " + esc(q.sub) : ""}</p>`;
+  if (q.concept) h += `<h4>Key concept</h4><div class="concept">${q.concept}</div>`;
+  if (q.why) {
+    const isAns = i => (q.kind === "tc" ? false : Array.isArray(q.ans) && q.ans.includes(i));
+    h += `<h4>Why each option is right or wrong</h4><table class="om why"><tr><th>Option</th><th>Choice</th><th>Why</th></tr>` +
+      q.why.map((w, i) => `<tr class="${isAns(i) ? "okrow" : ""}"><td><b>${LET[i]}</b>${isAns(i) ? " ✓" : ""}</td><td>${q.opts ? q.opts[i] : ""}</td><td>${w}</td></tr>`).join("") + `</table>`;
+  }
+  if (q.traps) h += `<h4>Common traps</h4><div class="trap">${q.traps}</div>`;
+  if (q.words && q.words.length) h += `<h4>Math words in this question</h4><table class="om"><tr><th>Word</th><th>Pronunciation</th><th>Meaning (easy English)</th><th>বাংলা অর্থ</th></tr>` +
+    q.words.map(r => `<tr><td><b>${esc(r[0])}</b></td><td class="pron"><button class="say" title="Listen" onclick="speak('${esc(r[0])}')">🔊</button> <span class="bn">${esc(r[3])}</span></td><td>${esc(r[1])}</td><td class="bn">${esc(r[2])}</td></tr>`).join("") + `</table>`;
+  return h;
+}
 
 /* actions on the current question */
 const act = {
@@ -381,11 +399,12 @@ function reviewItem(h, si, i) {
 }
 
 /* ---------------- practice mode ---------------- */
-let P = { measure: "quant", i: 0, fType: "all", fDiff: "all", fStat: "all" };
-function practice(m) { P.measure = m; P.i = 0; showPractice(); }
+let P = { measure: "quant", i: 0, fType: "all", fDiff: "all", fStat: "all", fTopic: "all" };
+function practice(m, topic) { P.measure = m; P.i = 0; P.fTopic = topic || "all"; if (topic) P.fType = "all"; showPractice(); }
 function pList() {
   return D[P.measure].filter(q => {
     const st = S.practice[q.id];
+    if (P.fTopic !== "all" && q.topic !== P.fTopic) return false;
     if (P.fType !== "all" && !(P.fType === "rc" ? ["rc", "rcma", "sel"].includes(q.kind) : P.fType === "ne" ? ["ne", "frac"].includes(q.kind) : P.fType === "mc" ? ["mc", "ma"].includes(q.kind) : q.kind === P.fType)) return false;
     if (P.fDiff !== "all" && String(q.diff) !== P.fDiff) return false;
     if (P.fStat === "new" && st && st.checked) return false;
@@ -422,6 +441,7 @@ function showPractice() {
    <div class="plain"><div class="side">
      <div class="stat"><b>${done.length}</b>/100 checked · <b>${ok}</b> correct</div>
      <div class="barwrap"><div style="width:${done.length}%"></div></div>
+     <label class="small">Topic</label><select onchange="P.fTopic=this.value;P.i=0;showPractice()">${opt([["all", "All topics"]].concat([...new Set(D[P.measure].map(x => x.topic))].map(x => [x, x])), P.fTopic)}</select>
      <label class="small">Type</label><select onchange="P.fType=this.value;P.i=0;showPractice()">${opt(types, P.fType)}</select>
      <label class="small">Level</label><select onchange="P.fDiff=this.value;P.i=0;showPractice()">${opt([["all", "All levels"], ["1", "Easy"], ["2", "Medium"], ["3", "Hard"]], P.fDiff)}</select>
      <label class="small">Status</label><select onchange="P.fStat=this.value;P.i=0;showPractice()">${opt([["all", "All"], ["new", "Not checked yet"], ["wrong", "Wrong answers"], ["right", "Correct answers"]], P.fStat)}</select>
@@ -493,6 +513,9 @@ function home() {
    ${resume}<div class="cards">${card("verbal")}${card("quant")}
    <div class="card"><h2>Analytical Writing</h2><div class="stat">${AWA.length} Issue prompts · 30 min each · essays saved</div><div class="stat">Drafts written: <b>${awaDone}</b>/${AWA.length}</div>
    ${AWA.map((p, i) => `<button class="btn alt" onclick="awa(${i})">Issue ${i + 1}</button>`).join("")}</div></div>
+   <h3>Practice by topic</h3><p class="note">Practice one topic at a time. The bar shows how many you have checked; green is your accuracy.</p>
+   <div class="topics">${["verbal", "quant"].map(m => `<div class="card"><h2>${NAME[m]}</h2>${[...new Set(D[m].map(x => x.topic))].map(tp => { const its = D[m].filter(x => x.topic === tp), dn = its.filter(x => S.practice[x.id] && S.practice[x.id].checked), ok = dn.filter(x => S.practice[x.id].ok).length;
+     return `<button class="topicbtn" onclick="practice('${m}','${tp}')"><span><b>${tp}</b> <span class="small">${its.length} questions</span></span><span class="small">${dn.length ? `${ok}/${dn.length} correct` : "not started"}</span><span class="tbar"><span style="width:${100 * dn.length / its.length}%"></span></span></button>`; }).join("")}</div>`).join("")}</div>
    <h3>Test history</h3>${hist}
    <p class="note" style="margin-top:24px">Tip: use <b>Save backup</b> now and then. Progress lives in this browser only; clearing browser data deletes it. <button class="linkbtn" onclick="resetAll()">Reset all progress</button></p>${coffeeFooter()}</div>`;
 }
@@ -590,7 +613,7 @@ document.addEventListener("keydown", e => { if (e.key === "Escape") closeCoffee(
 
 
 /* ---------- update checker ---------- */
-const APP_VERSION = "2026.11.29.2";
+const APP_VERSION = "2026.11.29.3";
 const REPO = "gre";
 const ONLINE_URL = "https://debapriyoguha.github.io/gre/general/";
 const ZIP_URL = "https://github.com/DebaPriyoGuha/gre/releases/latest/download/general-gre-practice.zip";
