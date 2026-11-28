@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GRE Practice: Free General and Physics GRE Apps</title>
+<meta name="description" content="Free, offline GRE practice apps: General GRE (Verbal, Quant, Writing) and Physics GRE, with full solutions, easy-English explanations and Bangla meanings.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root { --ink: #0E3B2C; --green: #1F7A4D; --green-2: #2E9A63; --yellow: #F6C945; --yellow-2: #EDB92A; --paper: #F3F6EA; --card: #FFFFFF; --line: #D7E2CF; --muted: #4B6157; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+html, body { overflow-x: hidden; }
+body { margin: 0; font-family: Inter, "Segoe UI", Arial, sans-serif; color: var(--ink); background: var(--paper); line-height: 1.6; }
+h1, h2, h3 { font-family: "Space Grotesk", Inter, sans-serif; line-height: 1.2; margin: 0 0 12px; }
+a { color: var(--green); }
+.wrap { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
+/* nav */
+nav { position: sticky; top: 0; z-index: 20; background: rgba(14,59,44,.97); color: #fff; }
+nav .wrap { display: flex; align-items: center; justify-content: space-between; height: 64px; }
+.logo { display: flex; align-items: center; gap: 10px; font-family: "Space Grotesk"; font-weight: 700; font-size: 20px; color: #fff; text-decoration: none; }
+.logo .mark { width: 34px; height: 34px; border-radius: 9px; background: var(--yellow); color: var(--ink); display: grid; place-items: center; font-size: 15px; font-weight: 700; }
+.links { display: flex; gap: 22px; align-items: center; }
+.links a { color: #DDEBDF; text-decoration: none; font-weight: 500; font-size: 15px; }
+.links a:hover { color: #fff; }
+/* buttons */
+.btn { display: inline-flex; align-items: center; gap: 8px; border-radius: 10px; padding: 12px 20px; font-weight: 600; font-size: 15px; text-decoration: none; border: 2px solid transparent; cursor: pointer; font-family: inherit; transition: transform .1s, background .15s; }
+.btn:hover { transform: translateY(-1px); }
+.btn.primary { background: var(--yellow); color: var(--ink); }
+.btn.primary:hover { background: var(--yellow-2); }
+.btn.green { background: var(--green); color: #fff; }
+.btn.green:hover { background: var(--green-2); }
+.btn.ghost { border-color: var(--green); color: var(--green); background: transparent; }
+.btn.ghost:hover { background: #E8F1E2; }
+.btn.light { border-color: rgba(255,255,255,.5); color: #fff; background: transparent; }
+.btn.small { padding: 8px 14px; font-size: 14px; }
+/* hero */
+.hero { background: radial-gradient(1200px 400px at 85% -10%, rgba(246,201,69,.35), transparent 60%), linear-gradient(160deg, #0E3B2C 0%, #155C40 70%, #1F7A4D 100%); color: #fff; padding: 84px 0 96px; }
+.hero .tag { display: inline-block; background: rgba(246,201,69,.18); color: var(--yellow); border: 1px solid rgba(246,201,69,.5); padding: 4px 12px; border-radius: 99px; font-size: 13px; font-weight: 600; margin-bottom: 18px; }
+.hero h1 { font-size: clamp(34px, 5vw, 56px); max-width: 760px; }
+.hero h1 span { color: var(--yellow); }
+.hero p { font-size: 19px; max-width: 640px; color: #D9EADF; margin: 0 0 30px; }
+.hero .cta { display: flex; gap: 12px; flex-wrap: wrap; }
+/* stats */
+.stats { margin-top: -44px; }
+.stats .grid { display: grid; grid-template-columns: repeat(4, 1fr); background: var(--card); border-radius: 16px; box-shadow: 0 10px 30px rgba(14,59,44,.12); overflow: hidden; }
+.stat { padding: 22px; text-align: center; border-right: 1px solid var(--line); }
+.stat:last-child { border-right: none; }
+.stat b { display: block; font-family: "Space Grotesk"; font-size: 32px; color: var(--green); }
+.stat span { color: var(--muted); font-size: 14px; }
+/* sections */
+section { padding: 80px 0 20px; }
+.kicker { color: var(--green); font-weight: 700; font-size: 13px; letter-spacing: 1.2px; text-transform: uppercase; }
+.lead { color: var(--muted); max-width: 680px; margin: 0 0 34px; font-size: 17px; }
+.apps { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+.app { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 28px; display: flex; flex-direction: column; position: relative; overflow: hidden; }
+.app::before { content: ""; position: absolute; left: 0; top: 0; right: 0; height: 6px; background: linear-gradient(90deg, var(--green), var(--yellow)); }
+.app .icon { width: 52px; height: 52px; border-radius: 14px; background: #E8F1E2; display: grid; place-items: center; font-size: 26px; margin-bottom: 14px; }
+.app h3 { font-size: 26px; }
+.app ul { padding: 0; margin: 6px 0 22px; list-style: none; }
+.app li { padding: 6px 0 6px 28px; position: relative; color: #23463A; }
+.app li::before { content: "✓"; position: absolute; left: 0; top: 6px; width: 20px; height: 20px; border-radius: 50%; background: var(--yellow); color: var(--ink); font-size: 12px; font-weight: 700; display: grid; place-items: center; }
+.app .actions { margin-top: auto; display: flex; gap: 10px; flex-wrap: wrap; }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 8px; }
+.chip { background: var(--paper); border: 1px solid var(--line); border-radius: 99px; padding: 2px 10px; font-size: 12.5px; color: var(--muted); }
+.features { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+.feat { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 22px; }
+.feat .e { font-size: 24px; }
+.feat h3 { font-size: 18px; margin: 8px 0 6px; }
+.feat p { margin: 0; color: var(--muted); font-size: 15px; }
+.steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; counter-reset: s; }
+.step { background: var(--ink); color: #fff; border-radius: 14px; padding: 24px; position: relative; }
+.step::before { counter-increment: s; content: counter(s); position: absolute; top: -14px; left: 20px; width: 32px; height: 32px; border-radius: 50%; background: var(--yellow); color: var(--ink); font-weight: 700; display: grid; place-items: center; }
+.step h3 { font-size: 18px; margin-top: 8px; }
+.step p { margin: 0; color: #CFE2D6; font-size: 15px; }
+.faq details { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 16px 20px; margin-bottom: 10px; }
+.faq summary { cursor: pointer; font-weight: 600; }
+.faq p { margin: 10px 0 0; color: var(--muted); }
+.support { background: linear-gradient(135deg, var(--yellow), #FBE08A); border-radius: 20px; padding: 40px; display: flex; align-items: center; justify-content: space-between; gap: 24px; flex-wrap: wrap; margin-top: 70px; }
+.support h2 { font-size: 28px; }
+.support p { margin: 0; color: #3D4A1C; }
+footer { margin-top: 70px; background: var(--ink); color: #BFD6C8; padding: 36px 0; font-size: 14px; }
+footer .wrap { display: flex; justify-content: space-between; gap: 20px; flex-wrap: wrap; }
+footer a { color: var(--yellow); }
+/* modal */
+.modal-bg { position: fixed; inset: 0; background: rgba(8,30,22,.6); display: none; align-items: center; justify-content: center; z-index: 100; padding: 16px; }
+.modal-bg.open { display: flex; }
+.modal { background: #fff; border-radius: 16px; max-width: 440px; width: 100%; padding: 26px; position: relative; box-shadow: 0 16px 40px rgba(0,0,0,.3); }
+.modal-x { position: absolute; top: 10px; right: 12px; border: none; background: none; font-size: 20px; color: #555; cursor: pointer; }
+.modal ol { padding-left: 20px; line-height: 2; }
+.copyrow { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+.copyrow code { background: var(--paper); border: 1px solid var(--line); border-radius: 6px; padding: 5px 9px; font-size: 15px; }
+@media (max-width: 860px) {
+  .apps, .features, .steps { grid-template-columns: 1fr; }
+  .stats .grid { grid-template-columns: 1fr 1fr; }
+  .stat:nth-child(2) { border-right: none; }
+  .stat:nth-child(-n+2) { border-bottom: 1px solid var(--line); }
+  .links a:not(.coffee) { display: none; }
+  .support { padding: 28px; }
+}
+</style>
+</head>
+<body>
+
+<nav><div class="wrap">
+  <a class="logo" href="#"><span class="mark">GRE</span> GRE Practice</a>
+  <div class="links"><a href="#apps">Apps</a><a href="#features">Features</a><a href="#how">How it works</a><a href="#faq">FAQ</a>
+    <a class="btn primary small coffee" href="#" onclick="openCoffee();return false;">☕ Buy me a coffee</a></div>
+</div></nav>
+
+<header class="hero"><div class="wrap">
+  <span class="tag">Free · Offline · No sign-up</span>
+  <h1>Prepare for the GRE with <span>real-format practice</span> and full solutions.</h1>
+  <p>Two free practice apps for the General GRE and the Physics GRE. Every question comes with a step-by-step solution, an easy-English explanation and a Bangla meaning.</p>
+  <div class="cta"><a class="btn primary" href="#general">General GRE</a><a class="btn light" href="#physics">Physics GRE</a></div>
+</div></header>
+
+<div class="stats"><div class="wrap"><div class="grid">
+  <div class="stat"><b>200</b><span>General GRE questions</span></div>
+  <div class="stat"><b>469</b><span>Physics GRE questions</span></div>
+  <div class="stat"><b>5</b><span>Essay prompts</span></div>
+  <div class="stat"><b>0</b><span>Accounts needed</span></div>
+</div></div></div>
+
+<section id="apps"><div class="wrap">
+  <div class="kicker">The apps</div>
+  <h2>Choose your test</h2>
+  <p class="lead">Use each app online, or download it once and practice without internet. Your answers are saved automatically.</p>
+  <div class="apps">
+    <article class="app" id="general">
+      <div class="icon">📘</div>
+      <h3>General GRE</h3>
+      <div class="chips"><span class="chip">Verbal</span><span class="chip">Quantitative</span><span class="chip">Analytical Writing</span></div>
+      <ul>
+        <li>100 Verbal + 100 Quant questions in the current test format</li>
+        <li>Adaptive timed test: Section 1 (12) and Section 2 (15)</li>
+        <li>Mark, Review and on-screen calculator, like the real test</li>
+        <li>Meaning and pronunciation of every word option</li>
+        <li>5 Issue essay prompts with a timer and guidance</li>
+      </ul>
+      <div class="actions">
+        <a class="btn green" href="https://debapriyoguha.github.io/general-gre-practice/" target="_blank" rel="noopener">Open online</a>
+        <a class="btn primary" href="https://github.com/DebaPriyoGuha/general-gre-practice/archive/refs/heads/main.zip">⬇ Download ZIP</a>
+        <a class="btn ghost" href="https://github.com/DebaPriyoGuha/general-gre-practice" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </article>
+    <article class="app" id="physics">
+      <div class="icon">⚛️</div>
+      <h3>Physics GRE</h3>
+      <div class="chips"><span class="chip">9 topics</span><span class="chip">5-choice</span><span class="chip">No calculator</span></div>
+      <ul>
+        <li>469 questions, 50+ in every official topic</li>
+        <li>Full practice test: 70 questions in 120 minutes, mixed by official weight</li>
+        <li>Timed 20-question quiz for any single topic</li>
+        <li>Filter practice by topic, level and your past results</li>
+        <li>Solve, explanation and Bangla meaning for every question</li>
+      </ul>
+      <div class="actions">
+        <a class="btn green" href="https://debapriyoguha.github.io/physics-gre-practice/" target="_blank" rel="noopener">Open online</a>
+        <a class="btn primary" href="https://github.com/DebaPriyoGuha/physics-gre-practice/archive/refs/heads/main.zip">⬇ Download ZIP</a>
+        <a class="btn ghost" href="https://github.com/DebaPriyoGuha/physics-gre-practice" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </article>
+  </div>
+</div></section>
+
+<section id="features"><div class="wrap">
+  <div class="kicker">Features</div>
+  <h2>Built for focused practice</h2>
+  <p class="lead">Everything you need to practice in the format you will see on test day, and to learn from every mistake.</p>
+  <div class="features">
+    <div class="feat"><div class="e">⏱️</div><h3>Real test format</h3><p>Official section sizes and timing, with Mark, Review and a visible timer.</p></div>
+    <div class="feat"><div class="e">📈</div><h3>Adaptive sections</h3><p>Your Section 1 result decides whether Section 2 is harder or easier.</p></div>
+    <div class="feat"><div class="e">🧮</div><h3>Full solutions</h3><p>Step-by-step solve plus a short tip on the idea or trap behind each question.</p></div>
+    <div class="feat"><div class="e">অ</div><h3>Bangla meaning</h3><p>Every question and word option explained in Bangla as well as easy English.</p></div>
+    <div class="feat"><div class="e">🔊</div><h3>Pronunciation</h3><p>Listen to questions and word options read aloud, with Bangla-script guides.</p></div>
+    <div class="feat"><div class="e">💾</div><h3>Auto-save</h3><p>Progress saves in your browser. Export a backup file any time.</p></div>
+  </div>
+</div></section>
+
+<section id="how"><div class="wrap">
+  <div class="kicker">How it works</div>
+  <h2>Start in a minute</h2>
+  <p class="lead">No installation, no account, no payment.</p>
+  <div class="steps">
+    <div class="step"><h3>Open or download</h3><p>Click "Open online", or download the ZIP and unzip it.</p></div>
+    <div class="step"><h3>Launch</h3><p>Open <code>index.html</code> in Chrome or Edge. On Windows, double-click the "Open" file.</p></div>
+    <div class="step"><h3>Practice</h3><p>Take a timed test or practice by topic. Review every answer with its solution.</p></div>
+  </div>
+</div></section>
+
+<section id="faq"><div class="wrap">
+  <div class="kicker">FAQ</div>
+  <h2>Questions</h2>
+  <div class="faq">
+    <details><summary>Is it really free?</summary><p>Yes. Both apps are free and open source under the MIT license.</p></details>
+    <details><summary>Do I need internet?</summary><p>Only to download. After that the apps run fully offline in your browser.</p></details>
+    <details><summary>Where are my answers saved?</summary><p>In your own browser on your own device. Nothing is sent anywhere. Use "Save backup" to keep a copy, and use the same browser each time.</p></details>
+    <details><summary>Are these official ETS questions?</summary><p>No. All questions are original practice items written in the GRE style. For scaled-score estimates, use the official ETS practice tests as well.</p></details>
+    <details><summary>Which browser should I use?</summary><p>Chrome or Edge on Windows, macOS or Linux. The audio feature uses your system's built-in English voice.</p></details>
+  </div>
+
+  <div class="support">
+    <div><h2>☕ Enjoying the apps?</h2><p>A small coffee helps keep them free and growing.</p></div>
+    <button class="btn green" onclick="openCoffee()">Buy me a coffee</button>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  <div>Free GRE practice apps · <a href="https://github.com/DebaPriyoGuha/general-gre-practice">General GRE</a> · <a href="https://github.com/DebaPriyoGuha/physics-gre-practice">Physics GRE</a></div>
+  <div>Not affiliated with or endorsed by ETS. GRE® is a registered trademark of ETS.</div>
+</div></footer>
+
+<div class="modal-bg" id="coffeeModal" onclick="if(event.target===this)closeCoffee()">
+  <div class="modal" role="dialog" aria-label="Buy me a coffee">
+    <button class="modal-x" onclick="closeCoffee()" title="Close">✕</button>
+    <h2>☕ Buy me a coffee</h2>
+    <p>If these apps helped your preparation, you can send any amount through <b>Airtm</b>.</p>
+    <ol>
+      <li>Open Airtm Send: <a class="btn green small" href="https://app.airtm.com/send-or-request/send" target="_blank" rel="noopener">Open Airtm ↗</a></li>
+      <li>Send to this email:<div class="copyrow"><code id="coffeeTo">debapriyoguha@gmail.com</code><button class="btn ghost small" onclick="copyCoffee(this)">Copy</button></div></li>
+      <li>Choose any amount and confirm.</li>
+    </ol>
+    <p style="color:#4B6157;font-size:14px;margin:0">Thank you for your support!</p>
+  </div>
+</div>
+
+<script>
+function openCoffee() { document.getElementById("coffeeModal").classList.add("open"); }
+function closeCoffee() { document.getElementById("coffeeModal").classList.remove("open"); }
+document.addEventListener("keydown", e => { if (e.key === "Escape") closeCoffee(); });
+function copyCoffee(b) {
+  const to = document.getElementById("coffeeTo").textContent;
+  const done = () => { b.textContent = "Copied ✓"; setTimeout(() => (b.textContent = "Copy"), 1500); };
+  const fallback = () => { const t = document.createElement("textarea"); t.value = to; document.body.appendChild(t); t.select();
+    try { document.execCommand("copy"); done(); } catch (e) { alert("Copy this email: " + to); } t.remove(); };
+  try { if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(to).then(done, fallback); else fallback(); } catch (e) { fallback(); }
+}
+</script>
+</body>
+</html>
