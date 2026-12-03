@@ -280,7 +280,7 @@ document.addEventListener("keydown", e => { if (e.key === "Escape") closeCoffee(
 
 
 /* ---------- update checker ---------- */
-const APP_VERSION = "2026.12.04.2";
+const APP_VERSION = "2026.12.04.3";
 const REPO = "gre";
 const ONLINE_URL = "https://debapriyoguha.github.io/gre/physics/";
 const ZIP_URL = "https://github.com/DebaPriyoGuha/gre/releases/latest/download/physics-gre-practice.zip";
