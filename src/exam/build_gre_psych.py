@@ -169,10 +169,56 @@ for area, lst in Q.items():
         items.append({"skill": area, "q": q, "opts": [opts[i] for i in order], "ans": order.index(0), "why": why})
 random.Random("gre-psych-order").shuffle(items)
 print(counts, len(items))
-EXAM = {"id": "gre-psychology", "title": "GRE Psychology Test", "short": "GRE Psychology", "version": "2026.12.29.1",
-        "intro": f"One full model test in the format of the GRE Psychology Subject Test: about 144 five-choice questions in 2 hours, covering biological, cognitive, social, developmental and clinical psychology, plus measurement, methodology and history.",
-        "scoreNote": "This is a raw count of correct answers, not an official scaled score (200 to 990).",
-        "sections": [{"name": "Psychology", "minutes": 120, "intro": f"{len(items)} questions. Each has five choices. There is no penalty for guessing.", "items": items}]}
+TESTS = [{"name": "Model Test 1", "items": items}]
+
+# ---------------- tests 2-10: concept bank + applied scenarios + generated statistics ----------------
+from psych_bank import groups, STEMS
+from psych_bank2 import SCEN, stats_items
+NT, PER = 9, 144
+cap = lambda x: x[0].upper() + x[1:]
+WHY = {"concept": "<b>{T}</b>: {d}.", "structure": "The {t} is most involved in {d}.", "drug": "{T} {d}.", "disorder": "{T} is characterized by {d}.", "person": "{T} {v} best known for {d}."}
+def make(area, kind, pairs, j, forward, rnd):
+    t, d = pairs[j]; others = [k for k in range(len(pairs)) if k != j]; pick = rnd.sample(others, 4)
+    v = "are" if " and " in t else "is"
+    if kind == "structure" and (t[0].isupper() or t.startswith("area ")):   # proper names take no article
+        t_art = t
+    else:
+        t_art = "the " + t
+    why = WHY[kind].format(t=t, T=cap(t), d=d, v=v).replace("The " + t, cap(t_art))
+    if forward:
+        q = STEMS[kind][0].format(d=d); right, wrongs = t, [pairs[k][0] for k in pick]
+    else:
+        q = STEMS[kind][1].format(t=t, T=cap(t)).replace(" is best known for", f" {v} best known for").replace("The " + t, cap(t_art)); right, wrongs = d, [pairs[k][1] for k in pick]
+    return (area, q, right, wrongs, why)
+buckets = [[] for _ in range(NT)]
+rnd = random.Random("psy-bank")
+for gi, (area, kind, pairs) in enumerate(groups()):
+    order = list(range(len(pairs))); rnd.shuffle(order)
+    for n, j in enumerate(order):
+        base = (gi * 5 + n) % NT
+        buckets[base].append(make(area, kind, pairs, j, True, rnd))
+        buckets[(base + 4) % NT].append(make(area, kind, pairs, j, False, rnd))
+for n, sc in enumerate(SCEN):
+    buckets[(n * 2) % NT].append(sc)
+need = [PER - len(b) for b in buckets]
+assert min(need) >= 0, need
+stats = stats_items(sum(need)); k = 0
+assert len(stats) == sum(need), (len(stats), sum(need))
+for t in range(NT):
+    buckets[t] += stats[k:k + need[t]]; k += need[t]
+for t, b in enumerate(buckets):
+    its = []
+    for n, (area, q, right, wrongs, why) in enumerate(b):
+        opts = [right] + wrongs; order = list(range(5)); random.Random(f"psy{t}{n}{q[:30]}").shuffle(order)
+        its.append({"skill": area, "q": q, "opts": [opts[i] for i in order], "ans": order.index(0), "why": why})
+    random.Random(f"order{t}").shuffle(its)
+    TESTS.append({"name": f"Model Test {t + 2}", "items": its})
+print("per test", [len(x["items"]) for x in TESTS], "stats", sum(need))
+FULL = len(TESTS) >= 10
+EXAM = {"tests": [{"name": x["name"], "sections": [{"name": "Psychology", "minutes": 120, "intro": f"{len(x['items'])} questions. Each has five choices. There is no penalty for guessing.", "items": x["items"]}]} for x in TESTS],
+        "beta": not FULL, "voiceBase": 0, "id": "gre-psychology", "title": "GRE Psychology Test", "short": "GRE Psychology", "version": "2026.12.29.2",
+        "intro": f"{'Ten full model tests' if FULL else 'One full model test'} in the format of the GRE Psychology Subject Test: about 144 five-choice questions in 2 hours each, covering biological, cognitive, social, developmental and clinical psychology, plus measurement, methodology and history.",
+        "scoreNote": "This is a raw count of correct answers, not an official scaled score (200 to 990)."}
 out = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "GRE", "github", "gre", "psychology", "data.js")
 open(out, "w", encoding="utf-8").write("window.EXAM = " + json.dumps(EXAM, ensure_ascii=False) + ";\n")
 print("wrote", out)
