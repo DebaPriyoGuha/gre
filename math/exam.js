@@ -13,7 +13,7 @@
     return (h ? h + ":" + String(m).padStart(2, "0") : m) + ":" + String(s).padStart(2, "0"); };
   const words = t => (String(t || "").trim().match(/\S+/g) || []).length;
   const isScored = i => ["mc", "fill", "multi"].includes(i.kind || "mc");
-  const norm = v => String(v == null ? "" : v).trim().toLowerCase().replace(/[.,!?;:'"]+$/g, "").replace(/\s+/g, " ");
+  const norm = v => String(v == null ? "" : v).trim().toLowerCase().replace(/[’‘]/g, "'").replace(/[.,!?;:"“”()]/g, "").replace(/\s+/g, " ");
   const isRight = (it, a) => (it.kind || "mc") === "multi" ? Array.isArray(a) && a.length === it.ans.length && it.ans.every(x => a.includes(x)) : (it.kind || "mc") === "fill" ? [].concat(it.ans).some(x => norm(x) === norm(a)) && norm(a) !== "" : a === it.ans;
   const scored = sec => sec.items.filter(isScored);
   const totalQ = () => E.sections.reduce((a, s) => a + s.items.length, 0);
