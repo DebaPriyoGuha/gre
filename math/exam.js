@@ -6,9 +6,18 @@
   const E = window.EXAM, KEY = "exam_beta_" + E.id, LET = "ABCDEFGH";
   const $ = s => document.querySelector(s);
   const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
-  let S; try { S = JSON.parse(localStorage.getItem(KEY) || "{}"); } catch (e) { S = {}; }
-  S.practice = S.practice || {}; S.history = S.history || [];
-  const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} };
+  /* several model tests: E.tests = [{name, sections}]; each test keeps its own progress and voices */
+  const TESTS = E.tests || [{ name: "Model Test 1", sections: E.sections }];
+  let TI = +(localStorage.getItem(KEY + "_ti") || 0); if (!(TI >= 0 && TI < TESTS.length)) TI = 0;
+  const tkey = i => KEY + (i ? "_t" + i : "");
+  let S;
+  function loadTest(i) {
+    TI = i; localStorage.setItem(KEY + "_ti", i); E.sections = TESTS[i].sections; E.voiceVariant = (E.voiceBase || 0) + i;
+    try { S = JSON.parse(localStorage.getItem(tkey(i)) || "{}"); } catch (e) { S = {}; }
+    S.practice = S.practice || {}; S.history = S.history || [];
+  }
+  loadTest(TI);
+  const save = () => { try { localStorage.setItem(tkey(TI), JSON.stringify(S)); } catch (e) {} };
   const fmt = t => { t = Math.max(0, Math.round(t)); const h = Math.floor(t / 3600), m = Math.floor(t % 3600 / 60), s = t % 60;
     return (h ? h + ":" + String(m).padStart(2, "0") : m) + ":" + String(s).padStart(2, "0"); };
   const words = t => (String(t || "").trim().match(/\S+/g) || []).length;
@@ -76,8 +85,10 @@
       S.history.map((r, k) => `<tr><td>${r.date}</td><td>${r.right}/${r.total} correct (${Math.round(100 * r.right / Math.max(1, r.total))}%)</td><td><button class="ex-btn small" onclick="examResult(${k})">Review</button></td></tr>`).join("") + `</table>` : "";
     const resume = S.cur ? `<div class="ex-card warn"><b>Test in progress.</b> <button class="ex-btn" onclick="examResume()">Resume</button> <button class="ex-btn alt" onclick="if(confirm('Discard the test in progress?')){S.cur=null;save();examHome()}">Discard</button></div>` : "";
     $("#app").innerHTML = `<div class="topbar"><div class="brand">${esc(E.short || E.title)}</div><div class="tbtns"></div></div>
-     <main class="ex-main"><h1>${esc(E.title)} <span class="ex-beta">Beta</span></h1><p>${E.intro}</p>${resume}
-     <div class="ex-card"><h2>🏁 Full model test</h2><p class="ex-small">One test in the real exam format: ${totalQ()} items, about ${fmt(totalMin() * 60).replace(/:00$/, "")} (h:mm). Each section has its own timer. You can move back and forth inside a section and mark items for review. When a section's time ends, it closes.</p>
+     <main class="ex-main"><h1>${esc(E.title)} ${E.beta === false ? "" : '<span class="ex-beta">Beta</span>'}</h1><p>${E.intro}</p>${resume}
+     ${TESTS.length > 1 ? `<div class="ex-card"><h2>🗂️ Choose a model test</h2><div class="ex-row">${TESTS.map((t, i) => { let st = ""; try { const h = (JSON.parse(localStorage.getItem(tkey(i)) || "{}").history || [])[0]; st = h ? ` · ${Math.round(100 * h.right / Math.max(1, h.total))}%` : ""; } catch (e) {}
+        return `<button class="ex-btn ${i === TI ? "" : "alt"}" onclick="examPickTest(${i})">${esc(t.name)}${st}</button>`; }).join("")}</div><p class="ex-small">Now open: <b>${esc(TESTS[TI].name)}</b>. Each test keeps its own answers, results and flashcards, and uses different listening voices.</p></div>` : ""}
+     <div class="ex-card"><h2>🏁 ${esc(TESTS[TI].name)}</h2><p class="ex-small">One test in the real exam format: ${totalQ()} items, about ${fmt(totalMin() * 60).replace(/:00$/, "")} (h:mm). Each section has its own timer. You can move back and forth inside a section and mark items for review. When a section's time ends, it closes.</p>
       <table class="ex-table"><tr><th>Section</th><th>Items</th><th>Time</th></tr>${rows}</table>
       <button class="ex-btn big" onclick="examStart()">Start the model test</button></div>
      <div class="ex-card"><h2>🃏 Flashcards</h2><p class="ex-small">Quick review with a 💡 hint, then flip the card. Cards you miss come back soon. The ones you know come back after 1, 3, 7 and 21 days.</p><button class="ex-btn alt" onclick="examCards(false,false)">Start flashcards</button></div>
@@ -208,9 +219,9 @@
     scrollTo(0, 0);
   }
 
-  Object.assign(window, { save, examCards: cards, examRate: rate, examHome: home, examPractice: practice, examStart: start, examShow: show, examResume: show, examEndSection: endSection, examResult: result, examReview: review });
+  Object.assign(window, { save, examPickTest: i => { if (S.cur && !confirm("A test is in progress. Switch anyway? It stays saved.")) return; loadTest(i); home(); }, examCards: cards, examRate: rate, examHome: home, examPractice: practice, examStart: start, examShow: show, examResume: show, examEndSection: endSection, examResult: result, examReview: review });
   Object.defineProperty(window, "S", { get: () => S });
-  document.title = E.title + " Practice Test (Beta) | Free Higher Study Tools";
+  document.title = E.title + (E.beta === false ? " Practice Tests" : " Practice Test (Beta)") + " | Free Higher Study Tools";
   window.addEventListener("beforeunload", save);
   home();
 })();
