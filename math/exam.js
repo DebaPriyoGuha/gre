@@ -208,7 +208,7 @@
     scrollTo(0, 0);
   }
 
-  Object.assign(window, { S, examCards: cards, examRate: rate, examHome: home, examPractice: practice, examStart: start, examShow: show, examResume: show, examEndSection: endSection, examResult: result, examReview: review });
+  Object.assign(window, { save, examCards: cards, examRate: rate, examHome: home, examPractice: practice, examStart: start, examShow: show, examResume: show, examEndSection: endSection, examResult: result, examReview: review });
   Object.defineProperty(window, "S", { get: () => S });
   document.title = E.title + " Practice Test (Beta) | Free Higher Study Tools";
   window.addEventListener("beforeunload", save);
