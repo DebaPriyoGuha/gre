@@ -196,3 +196,4 @@ body.exam .box-short { background: #f7f8fa; border-color: #dde2e8; }
 .upd.new { background: #FFFBEA; border-color: #F6C945; }
 .upd.ok { background: #E2F5E6; border-color: #7cc48f; }
 .upd .btn { display: inline-block; text-decoration: none; margin: 8px 6px 4px 0; }
+.formgrid { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; } .formgrid .btn { margin: 0; }

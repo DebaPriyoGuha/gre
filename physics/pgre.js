@@ -85,7 +85,8 @@ let TIMER = null, hideTime = false;
 function startTest(kind, topic) {
   if (S.current && !confirm("A test is already in progress. Discard it and start a new one?")) return;
   let ids, secs, title;
-  if (kind === "full") { ids = buildFull(); secs = FULL_MIN * 60; title = "Full Practice Test"; }
+  if (kind === "form") { ids = D.forms[topic].slice(); secs = FULL_MIN * 60; title = "Model Test " + (topic + 1); }
+  else if (kind === "full") { ids = buildFull(); secs = FULL_MIN * 60; title = "Random Practice Test"; }
   else { const pool = D.items.filter(q => q.topic === topic); ids = shuffle(pick(pool, Math.min(QUIZ_N, pool.length))); secs = Math.round(ids.length * 120 * 60 / 70); title = "Topic Quiz: " + TOP[topic].name; }
   S.current = { title, ids, ans: {}, mark: {}, left: secs, total: secs, cur: 0, view: "q", started: stamp() };
   save(); showTest();
@@ -223,8 +224,9 @@ function home() {
   $("#app").innerHTML = `<div class="topbar"><div class="brand">Physics GRE Practice</div><div class="tbtns"><button class="tb ghost" onclick="checkUpdate(true)">Check for updates</button><button class="tb ghost" onclick="exportData()">Save backup</button><label class="tb ghost" style="cursor:pointer">Load backup<input type="file" accept=".json" class="hidden" onchange="importData(this)"></label></div></div>
    <div class="home"><h1>Physics GRE Practice</h1><div id="updBox"></div>
    <p class="note">Current format: about 70 five-choice questions in 2 hours, no calculator, no penalty for wrong answers. Questions here are original practice questions in the Physics GRE style, ${D.items.length} in total; each has a Solve, an Explanation and a বাংলা অর্থ. Answers are saved automatically in this browser.</p>
-   ${resume}<div class="card"><h2>Full Practice Test</h2><div class="stat">${FULL_N} questions · ${FULL_MIN} minutes · topics mixed by official weight</div>
-   <button class="btn" onclick="startTest('full')">Start Full Test</button> <button class="btn alt" onclick="practice('all')">Practice All</button></div>
+   ${resume}${(D.forms || []).length ? `<div class="card"><h2>Model Tests</h2><div class="stat">${D.forms.length} fixed full tests · ${FULL_N} questions · ${FULL_MIN} minutes each · topics by official weight · no question repeats across tests</div>
+   <div class="formgrid">${D.forms.map((f, k) => { const h = S.history.find(x => x.title === "Model Test " + (k + 1)); return `<button class="btn ${h ? "alt" : ""}" onclick="startTest('form', ${k})">Model Test ${k + 1}${h ? ` (${h.right}/${h.n})` : ""}</button>`; }).join(" ")}</div></div>` : ""}<div class="card"><h2>Random Practice Test</h2><div class="stat">${FULL_N} questions · ${FULL_MIN} minutes · topics mixed by official weight</div>
+   <button class="btn" onclick="startTest('full')">Start Random Test</button> <button class="btn alt" onclick="practice('all')">Practice All</button></div>
    <div class="cards">${cards}</div><h3>Test history</h3>${hist}
    <p class="note" style="margin-top:24px">Tip: use <b>Save backup</b> now and then. Progress lives in this browser only. <button class="linkbtn" onclick="if(confirm('Delete ALL saved progress?')&&confirm('Are you sure?')){S=blank();save();home()}">Reset all progress</button></p>${coffeeFooter()}</div>`;
 }
@@ -280,7 +282,7 @@ document.addEventListener("keydown", e => { if (e.key === "Escape") closeCoffee(
 
 
 /* ---------- update checker ---------- */
-const APP_VERSION = "2026.12.20.5";
+const APP_VERSION = "2027.01.01.1";
 const REPO = "gre";
 const ONLINE_URL = "https://debapriyoguha.github.io/gre/physics/";
 const ZIP_URL = "https://github.com/DebaPriyoGuha/gre/releases/latest/download/physics-gre-practice.zip";
