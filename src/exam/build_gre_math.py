@@ -77,8 +77,8 @@ for k, (skill, q, opts, a, why) in enumerate(C):
 from gen_gre_math import all_tests
 SEC = lambda its: [{"name": "Mathematics", "minutes": 170, "intro": "66 questions. Each has five choices. There is no penalty for guessing, so answer every question.", "items": its}]
 TESTS = [{"name": "Model Test 1", "sections": SEC(items)}] + [{"name": f"Model Test {k}", "sections": SEC(its)} for k, its in enumerate(all_tests(items), 2)]
-EXAM = {"tests": TESTS, "beta": False, "id": "gre-math", "title": "GRE Mathematics Test", "short": "GRE Math", "version": "2026.12.20.1",
-        "intro": "Ten full model tests in the format of the GRE Mathematics Subject Test, each with about 66 multiple-choice questions in 2 hours 50 minutes, about half calculus, a quarter algebra and a quarter other topics. No calculator.",
+EXAM = {"tests": TESTS, "beta": False, "id": "gre-math", "title": "GRE Mathematics Test", "short": "GRE Math", "version": "2027.01.01.1",
+        "intro": "Twenty full model tests in the format of the GRE Mathematics Subject Test, each with about 66 multiple-choice questions in 2 hours 50 minutes, about half calculus, a quarter algebra and a quarter other topics. No calculator.",
         "scoreNote": "This is a raw count of correct answers, not an official scaled score (200 to 990).",
         "sections": [{"name": "Mathematics", "minutes": 170, "intro": "66 questions. Each has five choices. There is no penalty for guessing, so answer every question.", "items": items}]}
 out = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "GRE", "github", "gre", "math", "data.js")

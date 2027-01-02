@@ -1,5 +1,7 @@
-"""GRE Psychology beta: one full model test (144 questions, 2 hours). Right answer is written first, then shuffled.
-Content areas follow the ETS outline: biological, cognitive, social, developmental, clinical, measurement/methodology/other.
+"""GRE Psychology: twenty full model tests (about 144 questions, 2 hours each). Right answer is written first, then placed
+at a balanced position. Areas and counts follow the official ETS outline (Biological 30, Cognitive 29, Social 19,
+Developmental 18, Clinical 23, Measurement/Methodology/Other 25). Model Test 1 is hand-written, tests 2-20 come from
+psych_bank (concepts), psych_bank2 (scenarios + statistics), psych_bank3 (concepts), psych_bank4 (scenarios).
 Writes ../../GRE/github/gre/psychology/data.js"""
 import json, os, random
 
@@ -161,20 +163,42 @@ Q = {
  ("The 'Big Five' personality traits include openness, conscientiousness, extraversion, agreeableness and", ["neuroticism", "psychoticism", "intelligence", "introversion", "dominance"], "OCEAN."),
 ],
 }
-items, counts = [], {}
-for area, lst in Q.items():
-    counts[area] = len(lst)
-    for k, (q, opts, why) in enumerate(lst):
-        order = list(range(5)); random.Random(f"psy{area}{k}").shuffle(order)
-        items.append({"skill": area, "q": q, "opts": [opts[i] for i in order], "ans": order.index(0), "why": why})
-random.Random("gre-psych-order").shuffle(items)
-print(counts, len(items))
-TESTS = [{"name": "Model Test 1", "items": items}]
-
-# ---------------- tests 2-10: concept bank + applied scenarios + generated statistics ----------------
+from collections import defaultdict
 from psych_bank import groups, STEMS
 from psych_bank2 import SCEN, stats_items
-NT, PER = 9, 144
+from psych_bank3 import groups3
+from psych_bank4 import SCEN2
+
+# Official ETS question counts per content area (about 144 questions in all).
+QUOTA = {"Biological": 30, "Cognitive": 29, "Social": 19, "Developmental": 18, "Clinical": 23, "Measurement and Methods": 25}
+NT = 19  # generated tests: Model Tests 2-20
+
+def positions(n, seed):
+    """Balanced answer positions: each of A-E about n/5 times, in random order."""
+    p = [i % 5 for i in range(n)]; random.Random(seed).shuffle(p); return p
+
+def finish(raw, seed):
+    pos, rnd, its = positions(len(raw), "pos" + seed), random.Random("opt" + seed), []
+    for (area, q, right, wrongs, why), p in zip(raw, pos):
+        w = list(wrongs); rnd.shuffle(w)
+        its.append({"skill": area, "q": q, "opts": w[:p] + [right] + w[p:], "ans": p, "why": why})
+    return its
+
+# ---------------- Model Test 1: hand-written, moved to the official area counts ----------------
+OUT_OF_MT1 = ("Children typically say their first words at about", "The diagnostic manual most widely used by psychologists",
+              "Dialectical behavior therapy was first developed for")          # go to the generated pool
+INTO_MT1 = ("Complete damage to the right optic tract causes", "Before epilepsy surgery, a barbiturate", "Mice that lack the gene for leptin")
+mt1, moved_out = [], []
+for area, lst in Q.items():
+    for q, opts, why in lst:
+        (moved_out if q.startswith(OUT_OF_MT1) else mt1).append((area, q, opts[0], opts[1:], why))
+pool_scen = list(SCEN) + [s for s in SCEN2 if not s[1].startswith(INTO_MT1)] + moved_out
+mt1 += [s for s in SCEN2 if s[1].startswith(INTO_MT1)]
+assert len(moved_out) == 3 and len(mt1) == 144, (len(moved_out), len(mt1))
+random.Random("gre-psych-order").shuffle(mt1)
+TESTS = [{"name": "Model Test 1", "items": finish(mt1, "t1")}]
+
+# ---------------- Model Tests 2-20: concept banks + applied scenarios + generated statistics ----------------
 cap = lambda x: x[0].upper() + x[1:]
 WHY = {"concept": "<b>{T}</b>: {d}.", "structure": "The {t} is most involved in {d}.", "drug": "{T} {d}.", "disorder": "{T} is characterized by {d}.", "person": "{T} {v} best known for {d}."}
 def make(area, kind, pairs, j, forward, rnd):
@@ -185,39 +209,73 @@ def make(area, kind, pairs, j, forward, rnd):
     else:
         t_art = "the " + t
     why = WHY[kind].format(t=t, T=cap(t), d=d, v=v).replace("The " + t, cap(t_art))
+    plural = kind == "structure" and t in ("basal ganglia", "raphe nuclei", "mammillary bodies")
+    if plural: why = why.replace(" is most involved", " are most involved")
     if forward:
         q = STEMS[kind][0].format(d=d); right, wrongs = t, [pairs[k][0] for k in pick]
     else:
         q = STEMS[kind][1].format(t=t, T=cap(t)).replace(" is best known for", f" {v} best known for").replace("The " + t, cap(t_art)); right, wrongs = d, [pairs[k][1] for k in pick]
+        if plural: q = q.replace(" is most involved", " are most involved")
     return (area, q, right, wrongs, why)
-buckets = [[] for _ in range(NT)]
+
+seen = {x[1] for x in mt1}
+def fresh(item):
+    if item[1] in seen: return False
+    seen.add(item[1]); return True
+fwd, rev, scen = defaultdict(list), defaultdict(list), defaultdict(list)
 rnd = random.Random("psy-bank")
-for gi, (area, kind, pairs) in enumerate(groups()):
+for gi, (area, kind, pairs) in enumerate(groups() + groups3()):
     order = list(range(len(pairs))); rnd.shuffle(order)
-    for n, j in enumerate(order):
-        base = (gi * 5 + n) % NT
-        buckets[base].append(make(area, kind, pairs, j, True, rnd))
-        buckets[(base + 4) % NT].append(make(area, kind, pairs, j, False, rnd))
-for n, sc in enumerate(SCEN):
-    buckets[(n * 2) % NT].append(sc)
-need = [PER - len(b) for b in buckets]
-assert min(need) >= 0, need
-stats = stats_items(sum(need)); k = 0
-assert len(stats) == sum(need), (len(stats), sum(need))
-for t in range(NT):
-    buckets[t] += stats[k:k + need[t]]; k += need[t]
+    for j in order:
+        f, r = make(area, kind, pairs, j, True, rnd), make(area, kind, pairs, j, False, rnd)
+        if fresh(f): fwd[area].append((f"{gi}-{j}", f))
+        if fresh(r): rev[area].append((f"{gi}-{j}", r))
+for s in pool_scen:
+    if fresh(s): scen[s[0]].append(s)
+buckets = [[] for _ in range(NT)]
+unused = {}
+for area, qa in QUOTA.items():
+    N, r2 = NT * qa, random.Random("rev" + area)
+    seq = [x for _, x in fwd[area]]; home = {k: i % NT for i, (k, _) in enumerate(fwd[area])}   # forwards dealt round-robin
+    sc = scen[area][:]; r2.shuffle(sc); seq += sc
+    rv = rev[area][:]; r2.shuffle(rv)
+    need_rev = N - len(seq)
+    assert need_rev >= 0, (area, len(seq), N)
+    n_stats = max(0, need_rev - len(rv))
+    if n_stats:
+        assert area == "Measurement and Methods", (area, need_rev, len(rv))
+        st = [s for s in stats_items(n_stats + 40) if fresh(s)][:n_stats]
+        assert len(st) == n_stats, (len(st), n_stats)
+        seq += st
+    unused[area] = max(0, len(rv) - need_rev)
+    rv = rv[:need_rev]
+    per = [[] for _ in range(NT)]
+    for i, x in enumerate(seq):
+        per[i % NT].append(x)
+    # reverse items: fill the remaining room, never in the test that holds the same fact's forward question
+    room = [qa - len(p) for p in per]
+    placed = {}   # id of a placed reverse item -> (key, test)
+    for k, x in rv:
+        ok = [t for t in range(NT) if room[t] > 0 and t != home.get(k)]
+        if not ok:   # the only room left is in the test holding this fact's forward item: move another reverse item there
+            t0 = next(t for t in range(NT) if room[t] > 0)
+            mv = next(((y, t) for y in sum(per, []) for kk, t in [placed.get(id(y), (None, None))] if kk is not None and t != t0 and home.get(kk) != t0), None)
+            assert mv, area
+            y, t = mv; per[t].remove(y); per[t0].append(y); placed[id(y)] = (placed[id(y)][0], t0); room[t0] -= 1; room[t] += 1; ok = [t]
+        best = max(room[t] for t in ok); t = r2.choice([t for t in ok if room[t] == best])
+        per[t].append(x); room[t] -= 1; placed[id(x)] = (k, t)
+    assert all(len(p) == qa for p in per), (area, [len(p) for p in per])
+    for t in range(NT):
+        buckets[t] += per[t]
 for t, b in enumerate(buckets):
-    its = []
-    for n, (area, q, right, wrongs, why) in enumerate(b):
-        opts = [right] + wrongs; order = list(range(5)); random.Random(f"psy{t}{n}{q[:30]}").shuffle(order)
-        its.append({"skill": area, "q": q, "opts": [opts[i] for i in order], "ans": order.index(0), "why": why})
-    random.Random(f"order{t}").shuffle(its)
-    TESTS.append({"name": f"Model Test {t + 2}", "items": its})
-print("per test", [len(x["items"]) for x in TESTS], "stats", sum(need))
-FULL = len(TESTS) >= 10
+    random.Random(f"order{t}").shuffle(b)
+    TESTS.append({"name": f"Model Test {t + 2}", "items": finish(b, f"t{t + 2}")})
+print("per test", [len(x["items"]) for x in TESTS], "unused reverse items", unused)
+
+VERSION = "2027.01.02.1"
 EXAM = {"tests": [{"name": x["name"], "sections": [{"name": "Psychology", "minutes": 120, "intro": f"{len(x['items'])} questions. Each has five choices. There is no penalty for guessing.", "items": x["items"]}]} for x in TESTS],
-        "beta": not FULL, "voiceBase": 0, "id": "gre-psychology", "title": "GRE Psychology Test", "short": "GRE Psychology", "version": "2026.12.29.2",
-        "intro": f"{'Ten full model tests' if FULL else 'One full model test'} in the format of the GRE Psychology Subject Test: about 144 five-choice questions in 2 hours each, covering biological, cognitive, social, developmental and clinical psychology, plus measurement, methodology and history.",
+        "beta": False, "voiceBase": 0, "id": "gre-psychology", "title": "GRE Psychology Test", "short": "GRE Psychology", "version": VERSION,
+        "intro": "Twenty full model tests in the format of the GRE Psychology Subject Test, each with about 144 five-choice questions in 2 hours, covering biological, cognitive, social, developmental and clinical psychology, plus measurement, methodology and history.",
         "scoreNote": "This is a raw count of correct answers, not an official scaled score (200 to 990)."}
 out = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "GRE", "github", "gre", "psychology", "data.js")
 open(out, "w", encoding="utf-8").write("window.EXAM = " + json.dumps(EXAM, ensure_ascii=False) + ";\n")
